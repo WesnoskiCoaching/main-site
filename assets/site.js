@@ -138,6 +138,7 @@
 (function () {
   var march = document.querySelector('.march');
   if (!march || !window.matchMedia) return;
+  if (march.hasAttribute('data-nopin')) return;                /* page opted out: no pin, the page scrolls straight through */
   var ok = window.matchMedia('(min-width:1001px) and (min-height:760px) and (prefers-reduced-motion:no-preference)');
   var radios = march.querySelectorAll('input[type="radio"]');
   var run = document.createElement('div'); run.className = 'march-run'; run.setAttribute('aria-hidden', 'true');
