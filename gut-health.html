@@ -1,9 +1,8 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Why You’re Still Bloated | Wesnoski Coaching</title>
 <meta content="Recurring bloating, constipation or changing bowel habits deserve a clearer pattern. Start with what happens, when it happens and what has already been tried." name="description"/>
 <meta content="article" property="og:type"/>
@@ -16,64 +15,422 @@
 <link href="assets/favicon.ico" rel="icon" sizes="any"/>
 <link href="assets/logo-32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="assets/logo-180.png" rel="apple-touch-icon"/>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&amp;family=Instrument+Serif:ital@0;1&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="assets/base.css?v=20261112" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <script src="assets/consent.js"></script>
-<link href="assets/guide.css?v=20261112" rel="stylesheet"/>
-<link href="assets/site.css?v=20261112" rel="stylesheet"/><link href="assets/guide-review.css" rel="stylesheet"/><link rel="stylesheet" href="assets/guide-visuals.css">
-<script defer src="assets/guide-visuals.js"></script>
-<link rel="stylesheet" href="ui/shell.css?v=1795052430"/>
-<link rel="stylesheet" href="ui/fx.css?v=1795052430"/>
-<link rel="stylesheet" href="ui/pages.css?v=1795052430"/>
-<link rel="stylesheet" href="ui/guide.css?v=1795052430"/>
-<script src="ui/shell.js?v=1795052430"></script>
+<style id="cc-trail">
+.cc{position:fixed;left:16px;right:16px;bottom:16px;z-index:200;display:flex;justify-content:center;opacity:0;transform:translateY(12px);transition:opacity .3s,transform .3s}
+.cc.on{opacity:1;transform:none}
+.cc-in{max-width:760px;width:100%;display:flex;gap:18px;align-items:center;flex-wrap:wrap;background:#1f2a1c;color:#f6ecdf;border-radius:18px;padding:18px 20px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.cc-t{flex:1 1 320px;font-size:14px;line-height:1.5;margin:0}
+.cc-t a{color:#e8b04a;border-bottom:1px solid currentColor}
+.cc-b{display:flex;gap:10px}
+.cc .btn{padding:10px 20px;border-radius:999px;font:500 14px/1 'Hanken Grotesk',sans-serif;cursor:pointer;border:1px solid #e8b04a}
+.cc .cc-yes{background:#e8b04a;color:#1f2a1c}
+.cc .cc-no{background:transparent;color:#f6ecdf;border-color:rgba(246,236,223,.4)}
+.cc .btn:focus-visible{outline:2px solid #e8b04a;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.cc{transition:none}}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bone:#efe6da; --ink:#22170f; --ink2:#6b5647; --wall:#a0573c; --wall2:#9b4f35; --wall3:#d79a7a;
+  --olive:#2c3628; --olive2:#3a4634; --sand:#e8cfb0; --on:#f6ecdf; --on2:rgba(246,236,223,.72);
+  --serif:Fraunces,"Iowan Old Style",Georgia,serif; --sans:"Hanken Grotesk",system-ui,sans-serif; --ease:cubic-bezier(.23,1,.32,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip}
+body{background:var(--bone);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1240px,calc(100% - 48px));margin:0 auto}
+.serif{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;word-spacing:.04em;font-variation-settings:"opsz" 144}
+.btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 26px;border-radius:999px;background:var(--ink);color:var(--bone);font-weight:500;font-size:15.5px;transition:gap .3s var(--ease),transform .2s}
+.btn:hover{gap:14px}.btn:active{transform:scale(.97)}
+.btn.light{background:var(--bone);color:var(--ink)}
+.ul{border-bottom:1px solid currentColor;padding-bottom:2px;font-weight:500;font-size:15.5px}
+
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:30;transition:background .4s,color .4s}
+.navin{display:flex;align-items:center;gap:30px;height:76px;padding:0 clamp(20px,3vw,44px)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:500;white-space:nowrap}
+.btn{white-space:nowrap}
+@media (max-width:420px){.navin{gap:12px}.nav .btn{padding:0 14px;font-size:13px}.brand{font-size:15px}}
+.brand img{width:26px;height:26px}
+.links{display:flex;gap:24px;margin-left:auto;font-size:15px}
+.links a{opacity:.8}.links a:hover{opacity:1}
+.nav .btn{height:42px;padding:0 18px;font-size:14.5px}
+.nav.scrolled{background:rgba(239,230,218,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.menu{display:none;align-content:center;justify-items:center;gap:5px;width:44px;height:44px;margin-right:-8px;border:0;border-radius:10px;background:none;color:inherit;cursor:pointer;padding:0}.menu span{display:block;width:20px;height:1.5px;background:currentColor;transition:transform .3s var(--ease)}.nav.open .menu span:first-child{transform:translateY(3.25px) rotate(45deg)}.nav.open .menu span:last-child{transform:translateY(-3.25px) rotate(-45deg)}.menu:focus-visible{outline:2px solid currentColor}
+@media (max-width:900px){.links{display:none}.nav .btn{margin-left:auto}.menu{display:grid}.nav.open{background:var(--bone);color:var(--ink)}.nav.open .links{display:flex;position:absolute;top:76px;left:0;right:0;flex-direction:column;gap:0;margin:0;padding:8px clamp(20px,3vw,44px) 24px;background:var(--bone);font-size:20px;box-shadow:0 12px 24px rgba(34,23,15,.08)}.nav.open .links a{padding:12px 0;opacity:1;border-bottom:1px solid rgba(34,23,15,.08)}}
+.nav{color:var(--on)}
+.nav.scrolled{color:var(--ink)}
+.ph{position:relative;min-height:min(86svh,820px);display:flex;align-items:flex-end;color:var(--on);overflow:hidden;background:var(--ink)}
+.ph>img{position:absolute;inset:-6% 0 0;width:100%;height:106%;object-fit:cover;transform:scale(1.04);animation:settle 2.4s var(--ease) both}
+@keyframes settle{from{transform:scale(1.14);opacity:.4}to{transform:scale(1.04);opacity:1}}
+.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,12,6,.7),rgba(24,12,6,.25) 55%,rgba(24,12,6,.05)),linear-gradient(180deg,rgba(24,12,6,.35),transparent 30%,transparent 55%,rgba(24,12,6,.55))}
+.ph .in{position:relative;z-index:2;padding:150px 0 clamp(48px,7vh,90px)}
+.ph .kick{display:flex;gap:16px;align-items:center;flex-wrap:wrap;font-size:15px;color:var(--on2)}
+.ph h1{font-size:clamp(50px,8vw,128px);line-height:.92;margin-top:22px;max-width:13ch}
+.ph p.sub{font-size:clamp(18px,1.6vw,22px);max-width:42ch;margin-top:22px;color:rgba(246,236,223,.92)}
+.rise{animation:rise 1.1s var(--ease) both}
+.rise.d1{animation-delay:.12s}.rise.d2{animation-delay:.24s}
+@keyframes rise{from{opacity:0;translate:0 22px}to{opacity:1;translate:0 0}}
+.rv{opacity:0;translate:0 26px;transition:opacity .9s var(--ease),translate .9s var(--ease)}
+.rv.in{opacity:1;translate:0 0}
+.close{position:relative;background:var(--wall);color:var(--on);overflow:hidden;min-height:min(100svh,860px);display:flex;align-items:center}
+.close img{position:absolute;right:max(0px,calc(50% - 640px));bottom:0;height:min(94%,860px);width:auto;max-width:none;filter:drop-shadow(0 30px 50px rgba(30,12,5,.35))}
+.close .in{position:relative;z-index:2;padding:120px 0}
+.close h2{font-size:clamp(54px,8vw,128px);line-height:.9;max-width:8ch}
+.close p{font-size:19px;max-width:34ch;margin-top:22px;color:rgba(246,236,223,.92)}
+.close .btn{margin-top:32px}
+.close small{display:block;margin-top:24px;font-size:14px;max-width:44ch;color:var(--on)}
+@media (max-width:860px){.close{align-items:flex-start}.close img{right:-10%;height:46%;opacity:.95}.close .in{padding:110px 0 46svh}}
+.close.plain{min-height:0;justify-content:center;text-align:center}.close.plain .in{display:flex;flex-direction:column;align-items:center;padding:clamp(96px,12vw,160px) 0}.close.plain h2{margin-left:auto;margin-right:auto}.close.plain p,.close.plain small{margin-left:auto;margin-right:auto}
+@media (max-width:860px){.close.plain .in{padding:96px 0}}
+.close small a+a{margin-left:18px}
+footer{background:var(--ink);color:rgba(246,236,223,.7);padding:70px 0 50px;font-size:14px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+.fgrid h4{font-weight:500;color:var(--on);font-size:14px;margin-bottom:10px}
+.fgrid a{display:block;padding:3px 0}.fgrid a:hover{color:var(--on)}
+.legal{border-top:1px solid rgba(246,236,223,.12);margin-top:44px;padding-top:22px;font-size:12.5px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.foot-legal-links{display:flex;gap:18px}
+@media (max-width:760px){.fgrid{grid-template-columns:1fr 1fr}}
+.prog{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--wall);transform-origin:left;transform:scaleX(var(--pr,0));z-index:40}
+.ph .byline{font-size:14px;color:var(--on2);margin-top:12px}
+.lead{padding:clamp(80px,9vw,130px) 0 clamp(30px,4vw,60px)}
+.lead>p{font-family:var(--serif);font-weight:300;font-size:clamp(24px,2.5vw,34px);line-height:1.3;max-width:34ch;letter-spacing:-.01em}
+.lead>p+p{margin-top:16px}
+.route{margin-top:clamp(40px,5vw,70px);background:#f6efe6;border-radius:26px;padding:clamp(20px,3vw,40px)}
+.route figcaption{font-family:var(--serif);font-size:clamp(21px,1.8vw,26px);margin-bottom:16px}
+.route svg{width:100%;height:auto;display:block;max-height:420px}
+.body{display:grid;grid-template-columns:270px minmax(0,720px);gap:clamp(40px,7vw,120px);padding:clamp(20px,3vw,40px) 0 clamp(80px,9vw,120px)}
+.rail{position:sticky;top:110px;align-self:start;display:flex;flex-direction:column;gap:2px;max-height:calc(100svh - 140px);overflow:auto}
+.rail small{font-size:13.5px;color:var(--ink2);margin-bottom:12px}
+.rail a{display:grid;grid-template-columns:30px 1fr;gap:8px;padding:8px 0 8px 16px;border-left:2px solid rgba(34,23,15,.1);font-size:14.5px;line-height:1.35;color:var(--ink2);transition:color .3s,border-color .3s}
+.rail a span{font-family:var(--serif);color:var(--wall2)}
+.rail a:hover{color:var(--ink)}
+.rail a.on{color:var(--ink);border-color:var(--wall);font-weight:500}
+.chap{padding-top:clamp(40px,5vw,70px);scroll-margin-top:90px}
+.chap+.chap{border-top:1px solid rgba(34,23,15,.1);margin-top:clamp(40px,5vw,70px)}
+.cn{font-size:14px;color:var(--ink2)}
+.cn span{color:var(--wall2);font-size:18px}
+.chap>h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;font-size:clamp(34px,3.6vw,54px);line-height:1.02;margin:12px 0 24px}
+.chap p{font-size:18px;line-height:1.72;color:#3a2a1f;margin-top:16px}
+.chap p.first{font-size:20.5px;line-height:1.6;color:var(--ink)}
+.chap h3,.chap h4{font-family:var(--serif);font-weight:400;font-size:clamp(23px,2vw,28px);line-height:1.15;margin-top:32px}
+.chap ul,.chap ol:not(.guide-flow):not(.estrogen-flow){margin:16px 0 0;padding:0;list-style:none}
+.chap ul li{position:relative;padding:8px 0 8px 24px;font-size:17.5px;line-height:1.6;border-bottom:1px solid rgba(34,23,15,.08)}
+.chap ul li::before{content:"";position:absolute;left:4px;top:19px;width:8px;height:8px;border-radius:50%;background:var(--wall3)}
+.chap p.gd-note,.chap p.check-note{background:var(--sand);border-radius:18px;padding:24px 24px;font-family:var(--serif);font-size:22px;line-height:1.35;color:var(--ink);margin-top:24px}
+.chap p.check-note{font-family:var(--sans);font-size:15.5px}
+.chap p.bullet,.chap p.sequence-step{position:relative;padding-left:24px;margin-top:8px}
+.chap p.bullet::before{content:"";position:absolute;left:4px;top:12px;width:8px;height:8px;border-radius:50%;background:var(--wall3)}
+.chap p.sequence-step{padding:16px 24px;background:#f6efe6;border-radius:16px;border-left:3px solid var(--wall)}
+.chap a:not(.btn){color:var(--wall2);border-bottom:1px solid currentColor}
+.chap .btn{margin-top:8px}
+/* figures from the original guides, restyled */
+.gv-panel,.reference-visual{margin:32px 0 24px}
+.gv-panel figcaption,.reference-visual figcaption{font-family:var(--serif);font-size:clamp(21px,1.8vw,26px);margin-bottom:16px;line-height:1.2}
+.gv-flow,.gv-tiles,.gv-stats,.report-halves{display:grid;gap:12px}
+.gv-flow{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.gv-tiles{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.gv-flow>div,.gv-tile,.report-halves>div{background:var(--sand);border-radius:18px;padding:24px 24px 24px;transition:transform .5s var(--ease)}
+.gv-tile,.report-halves>div{background:#f6efe6;border:1px solid rgba(34,23,15,.08)}
+.gv-flow>div:hover,.gv-tile:hover{transform:translateY(-3px)}
+.gv-number,.diagram-number{display:block;font-family:var(--serif);font-size:36px;line-height:1.05;color:var(--wall2)}
+.gv-flow h4,.gv-tile h4,.report-halves h3,.gv-timeline h4{font-family:var(--sans)!important;font-size:17px!important;font-weight:500;margin-top:12px!important;line-height:1.3!important}
+.chap .gv-flow p,.chap .gv-tile p,.chap .gv-timeline p,.report-halves p{font-size:15.5px;line-height:1.5;margin-top:8px;color:var(--ink2)}
+.march-fig .gv-flow{grid-template-columns:repeat(5,1fr);gap:8px}
+.march-fig .gv-flow>div{color:var(--on);min-height:190px;display:flex;flex-direction:column}
+.march-fig .gv-flow>div:nth-child(1){background:var(--wall)}.march-fig .gv-flow>div:nth-child(2){background:var(--olive)}.march-fig .gv-flow>div:nth-child(3){background:#8a5a3f}.march-fig .gv-flow>div:nth-child(4){background:#5f6b4e}.march-fig .gv-flow>div:nth-child(5){background:var(--wall2)}
+.march-fig .gv-number{display:none}
+.march-fig .gv-flow h4{font-family:var(--serif)!important;font-weight:300;font-size:64px!important;line-height:.9!important;margin:0!important;flex:1}
+.chap .march-fig .gv-flow p{color:rgba(246,236,223,.9);font-size:14px}
+.gv-stats{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.gv-stats>div{background:var(--olive);color:var(--on);border-radius:18px;padding:24px}
+.gv-stats strong{font-family:var(--serif);font-weight:300;font-size:48px;line-height:1}
+.chap .gv-stats p{color:var(--on2);margin-top:8px;font-size:15px}
+.chap p.gv-caption{font-size:14.5px;color:var(--ink2);margin-top:12px}
+.gv-timeline{display:grid;gap:0;border-left:2px solid var(--wall3);margin-left:8px}
+.gv-timeline>section{position:relative;padding:4px 0 24px 24px}
+.gv-timeline>section::before{content:"";position:absolute;left:-7px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--wall)}
+.gv-timeline .gv-number{font-family:var(--sans);font-size:13.5px;font-weight:500;color:var(--wall2);text-transform:none}
+.gv-timeline h4{margin-top:4px!important}
+.gv-bars{display:grid;gap:16px;background:#f6efe6;border-radius:18px;padding:24px}
+.gv-bar-label{display:flex;justify-content:space-between;font-size:15px;color:var(--ink2)}
+.gv-bar-label strong{font-family:var(--serif);font-weight:400;font-size:22px;color:var(--ink)}
+.gv-bar-track{height:10px;border-radius:99px;background:rgba(34,23,15,.08);margin-top:8px;overflow:hidden}
+.gv-bar-fill{height:100%;width:var(--amount);background:linear-gradient(90deg,var(--wall3),var(--wall));border-radius:99px}
+.gv-axis{display:flex;justify-content:space-between;font-size:13px;color:var(--ink2);margin-top:8px;padding:0 24px}
+.gv-map{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}
+.gv-map a{display:flex;gap:12px;align-items:baseline;padding:16px 16px;border-radius:14px;background:#f6efe6;font-weight:500;transition:background .3s}
+.gv-map a:hover{background:var(--sand)}
+.gv-map b{font-family:var(--serif);font-weight:400;color:var(--wall2)}
+.report-halves{grid-template-columns:1fr 1fr}
+.range-key{display:flex;gap:20px;font-size:14px;color:var(--ink2);margin-bottom:12px}
+.range-key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px;background:rgba(34,23,15,.14)}
+.range-key span+span::before{background:var(--wall)}
+.range-row{display:grid;grid-template-columns:150px 1fr;gap:8px 16px;align-items:center;padding:16px 0;border-bottom:1px solid rgba(34,23,15,.08)}
+.range-row b{font-weight:500}
+.range-track{position:relative;height:12px;border-radius:99px;background:rgba(34,23,15,.12)}
+.range-track span{position:absolute;top:0;bottom:0;border-radius:99px;background:var(--wall)}
+.range-values{grid-column:2;display:flex;justify-content:space-between;font-size:14px;color:var(--ink2)}
+.range-values strong{color:var(--wall2);font-weight:500}
+.reference-visual>p{font-size:15px;color:var(--ink2);margin-top:12px}
+.guide-flow,.estrogen-flow{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;padding:0}
+.guide-flow li,.estrogen-flow li{background:var(--sand);border-radius:16px;padding:16px}
+.guide-flow b,.estrogen-flow b{display:block;font-family:var(--serif);font-weight:400;font-size:30px;color:var(--wall2)}
+.guide-flow strong,.estrogen-flow strong{font-weight:500;font-size:16px}
+.reference-table{margin:16px 0 8px;overflow-x:auto;border-radius:18px;border:1px solid rgba(34,23,15,.1);background:#fbf7f1}
+.reference-table table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.45}
+.reference-table th,.reference-table td{text-align:left;padding:12px 16px;vertical-align:top;border-bottom:1px solid rgba(34,23,15,.08)}
+.reference-table thead th{background:var(--olive);color:var(--on);font-weight:500;font-size:14px}
+.reference-table tbody th{font-weight:500;color:var(--ink)}
+.reference-table tbody tr:last-child>*{border-bottom:0}
+.reference-table:focus-visible{outline:2px solid var(--wall);outline-offset:2px}
+.prep-check,.readiness-checks label{display:flex;gap:16px;align-items:flex-start;padding:16px 16px;margin-top:8px;border-radius:14px;background:#f6efe6;cursor:pointer;font-size:16.5px;line-height:1.5;transition:background .3s}
+.prep-check:hover,.readiness-checks label:hover{background:var(--sand)}
+.prep-check input,.readiness-checks input{appearance:none;flex:none;width:22px;height:22px;border-radius:7px;border:1.5px solid var(--ink2);margin-top:1px;display:grid;place-items:center;cursor:pointer;transition:background .2s,border-color .2s}
+.prep-check input:checked,.readiness-checks input:checked{background:var(--wall);border-color:var(--wall)}
+.prep-check input:checked::after,.readiness-checks input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.prep-check input:focus-visible,.readiness-checks input:focus-visible{outline:2px solid var(--wall);outline-offset:2px}
+.prep-check:has(input:checked) span,.readiness-checks label:has(input:checked) span{color:var(--ink2)}
+.readiness-checks{display:grid;gap:20px;margin-top:16px}
+.readiness-checks fieldset{border:0;padding:0}
+.readiness-checks legend{font-family:var(--serif);font-size:24px;margin-bottom:8px}
+.check-count{display:inline-block;margin-top:16px;padding:8px 16px;border-radius:99px;background:var(--ink);color:var(--bone);font-size:14.5px;font-weight:500}
+.dl{margin-top:clamp(40px,5vw,70px);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:var(--olive);color:var(--on);border-radius:24px;padding:clamp(26px,3vw,40px)}
+.dl h2{font-size:clamp(30px,3vw,44px);line-height:1}
+.dl p{color:var(--on2);margin-top:8px}
+.more{padding:0 0 clamp(90px,10vw,140px)}
+.more h2{font-size:clamp(34px,3.6vw,54px);line-height:1}
+.more .row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.more a{border-radius:20px;padding:24px;color:var(--on);min-height:220px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .5s var(--ease)}
+.more a:hover{transform:translateY(-4px)}
+.more a b{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.08}
+.more a span{font-size:15px;color:rgba(246,236,223,.85)}
+.more a.lp{color:var(--ink)}.more a.lp span{color:rgba(34,23,15,.7)}
+@media (max-width:960px){.body{grid-template-columns:1fr}.rail{display:none}.march-fig .gv-flow{grid-template-columns:1fr 1fr}.march-fig .gv-flow>div{min-height:150px}.more .row{grid-template-columns:1fr}}
+@media (max-width:640px){
+ .report-halves{grid-template-columns:1fr}
+ .march-fig .gv-flow{grid-template-columns:1fr}.march-fig .gv-flow>div{min-height:0;flex-direction:row;align-items:center;gap:16px}.march-fig .gv-flow h4{font-size:48px!important;flex:none}
+ .range-row{grid-template-columns:1fr}.range-values{grid-column:1}
+ .reference-table{overflow:visible;border:0;background:none}
+ .reference-table table,.reference-table tbody,.reference-table tr,.reference-table th,.reference-table td{display:block}
+ .reference-table thead{display:none}
+ .reference-table tr{background:#fbf7f1;border:1px solid rgba(34,23,15,.1);border-radius:16px;padding:8px 0;margin-bottom:8px}
+ .reference-table th,.reference-table td{border:0;padding:8px 16px}
+ .reference-table tbody th{font-family:var(--serif);font-weight:400;font-size:20px}
+ .reference-table td[data-label]::before{content:attr(data-label);display:block;font-size:12.5px;font-weight:500;color:var(--wall2)}
+}
+.lead:not(:has(>p)){padding-top:clamp(44px,5vw,70px)}
+/* Jimmy's framework guides */
+.chap .claim{margin:32px 0;padding:24px 32px;border-left:3px solid var(--wall);background:rgba(184,106,77,.07);border-radius:0 14px 14px 0}
+.chap .claim p{font-family:var(--serif);font-size:clamp(21px,1.9vw,25px);line-height:1.38;color:var(--ink);margin:0}
+.chap .note{margin:24px 0;padding:24px 24px;background:#f7f0e6;border:1px solid rgba(34,23,15,.08);border-radius:14px}
+.chap .note b{display:block;font-weight:500;font-size:15px;margin-bottom:8px;color:var(--wall2)}
+.chap .note p{margin:0;font-size:16px;color:var(--ink2)}
+.chap .note.warn{background:rgba(44,54,40,.06)}
+.chap .note.warn b{color:var(--olive)}
+.chap .sub{margin:32px 0 12px;font-family:var(--serif);font-size:22px;color:var(--ink)}
+.chap .mt{margin-top:24px}
+.chap .minicard{margin:16px 0;padding:20px 24px;background:#fbf6ef;border:1px solid rgba(34,23,15,.08);border-radius:14px}
+.chap .minicard h4,.chap .minicard b{font-weight:500;color:var(--ink)}
+.chap .minicard p{margin:8px 0 0;font-size:16px}
+.chap ol.steps{padding-left:0;counter-reset:st;list-style:none;margin:16px 0}
+.chap ol.steps li{counter-increment:st;position:relative;padding:16px 0 16px 52px;border-top:1px solid rgba(34,23,15,.08)}
+.chap ol.steps li::before{content:counter(st,decimal-leading-zero);position:absolute;left:0;top:13px;font-family:var(--serif);font-size:20px;color:var(--wall2)}
+.chap p.lead{font-family:var(--serif);font-size:clamp(21px,1.9vw,25px);line-height:1.38;color:var(--ink)}
+.chap .guide-table{margin:24px 0;overflow-x:auto;border:1px solid rgba(34,23,15,.1);border-radius:14px;background:#fbf6ef}
+.chap .guide-table table{width:100%;border-collapse:collapse;font-size:15px}
+.chap .guide-table th{text-align:left;font-weight:500;padding:16px 16px;background:rgba(34,23,15,.04);border-bottom:1px solid rgba(34,23,15,.1)}
+.chap .guide-table td{padding:12px 16px;vertical-align:top;border-top:1px solid rgba(34,23,15,.07)}
+.chap .guide-table tr:first-child td{border-top:0}
+@media (max-width:440px){.navin .brand{font-size:0;gap:0}.navin .brand img{width:32px;height:32px}}
+.close.plain{min-height:0;justify-content:center;text-align:center}.close.plain .in{display:flex;flex-direction:column;align-items:center;padding:clamp(96px,12vw,160px) 0}.close.plain h2{margin-left:auto;margin-right:auto}.close.plain p,.close.plain small{margin-left:auto;margin-right:auto}
+@media (max-width:860px){.close.plain .in{padding:96px 0}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;translate:0 0}}
+</style>
+<script id="polish-js">document.documentElement.classList.add("js")</script>
+<style id="polish">
+/* Polish layer, 2026-12-11. Impeccable audit + Taste checker + Emil Kowalski rules.
+   Added to every design C page by polish.py. Brand colours, fonts, copy and links are unchanged. */
+
+/* Typography: no lone words on the last line, comfortable line length */
+h1,h2,h3,h4{text-wrap:balance}
+p,li,blockquote,figcaption,dd{text-wrap:pretty}
+/* 60ch is about 75 characters of this typeface */
+.chap p,.chap li,main section>p,main .wrap>p,.note p,.claim p,.legal-page p,.legal-page li{max-width:60ch}
+
+/* Contrast: cream text on terracotta and olive at full strength (WCAG AA 4.5:1 or better) */
+:root{--on2:rgba(246,236,223,.9)}
+.close p,.bg-terra p,.bg-terra .lede,.bg-terra .eyebrow,.bg-dark .lede,#download .eyebrow,#download .lede,.badge-note{color:var(--on)!important}
+.more a span{color:var(--on)}
+.plate{color:var(--on)}
+.plate em{opacity:1!important;z-index:2;color:var(--on)}
+.more a.lp span{color:#2e1f15}
+.legal,.legal p{color:#a89d92;opacity:1!important}
+.bg-warm .c-role,.bg-warm .eyebrow,#apply .eyebrow{color:#86432d}
+/* text over photographs: a soft shadow so it stays readable on bright patches */
+.ph .kick,.ph .byline,.nav:not(.scrolled) #navlinks a,.cph .cap{text-shadow:0 1px 14px rgba(20,10,4,.45)}
+@media (max-width:760px){
+  .cph .cap{padding-top:64px}
+  .cph .cap::before{content:"";position:absolute;inset:-40px -60px -60px;z-index:-1;background:linear-gradient(180deg,transparent,rgba(20,10,4,.72) 55%)}
+}
+
+/* flow tiles: the step text takes the tile's own text colour at full strength */
+.gv-flow>div p{color:inherit!important}
+/* nav links over a hero photograph: a dark band at the top of the picture */
+.ph::before{content:"";position:absolute;inset:0 0 auto;height:180px;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(20,10,4,.55),transparent)}
+
+/* Heading sizes step down by level */
+.close h2{font-size:clamp(46px,6.6vw,96px)}
+.cph h3{font-size:clamp(32px,3.2vw,50px)}
+.ph h1[data-long],#h1[data-long]{font-size:clamp(42px,5.6vw,88px);max-width:18ch}
+
+/* Callouts: a soft panel instead of a coloured side stripe */
+.claim{border-left:0!important;border-radius:16px!important;background:rgba(184,106,77,.09)}
+.sequence-step{border-left:0!important}
+
+/* Headings retagged h4 to h3 in the guides keep their look */
+.cell h3{font-family:var(--sans);font-size:17px;font-weight:600;margin-top:14px;line-height:1.3}
+.gv-flow h3,.gv-tile h3,.gv-timeline h3,.report-halves h2{font-family:var(--sans)!important;font-size:17px!important;font-weight:500;margin-top:12px!important;line-height:1.3!important}
+.gv-timeline h3{margin-top:4px!important}
+.march-fig .gv-flow h3{font-family:var(--serif)!important;font-weight:300;font-size:48px!important;line-height:.9!important;margin:0!important;flex:none}
+.chap .minicard h3{font-weight:500;color:var(--ink)}
+
+/* Keyboard focus you can always see */
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.btn:focus-visible{outline-offset:4px}
+
+/* Phones: 44px tap targets, nothing past the screen edge */
+@media (max-width:760px){
+  .fgrid a{display:flex;align-items:center;min-height:44px;padding:0}
+  .fgrid{row-gap:12px}
+  a.ul{display:inline-flex;align-items:center;min-height:44px}
+}
+@media (max-width:420px){
+  .fgrid{grid-template-columns:1fr}
+  .fgrid a{overflow-wrap:anywhere}
+  .cqt-ctl{flex-wrap:wrap}
+}
+
+/* Press and hover (Emil): quick ease-out, a small press, hover only where there is a mouse */
+.btn{transition:gap .3s var(--ease),transform .16s var(--ease),background-color .2s var(--ease),box-shadow .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.more a:active,.chips button:active{transform:scale(.98);transition-duration:.12s}
+@media (hover:none){.btn:hover{gap:inherit}.more a:hover{transform:none}}
+.dot{animation-iteration-count:3!important}
+
+/* Without JavaScript, and with reduced motion, everything is already in place */
+html:not(.js) .rv{opacity:1;translate:none}
+html:not(.js) .sh-copy{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1!important;translate:none!important}.dot{animation:none}}
+</style>
+<style id="trail">
+/* Trail, chosen 2026-12-11. The site-wide part: night olive, deep clay and gold.
+   The home page also gets its own Trail block (drawings, MARCH trail) from editions.py. */
+:root{--ink2:#4e3c30;--wall:#7f3d27;--wall2:#7a3a25;--olive:#1f2a1c;--gold:#e8b04a}
+html{scroll-padding-top:100px}
+h2.serif{letter-spacing:-.03em}
+.bg-dark{background:#1f2a1c}
+.bg-dark .eyebrow,.bg-dark .c-role{color:var(--gold)}
+.close{background:#1f2a1c}
+.close::before{content:"";position:absolute;inset:auto 0 0;height:45%;background:radial-gradient(60% 100% at 80% 100%,rgba(232,176,74,.18),transparent 70%);pointer-events:none}
+.close .wrap{position:relative;z-index:1}
+/* keyboard focus: dark ring on light grounds, gold ring on dark ones */
+:focus-visible{outline-color:var(--focus,#22170f)!important}
+.ph,.close,.bg-dark,.bg-terra,.labs,.march,.otr,.coaches,footer,.sh-copy{--focus:var(--gold)}
+.nav.scrolled{--focus:#22170f}
+.dl,#download{--focus:#f6ecdf}
+.dl a.btn:focus-visible,#download a.btn:focus-visible{outline-width:3px!important;outline-offset:4px!important}
+.apx-panel{background:#1f2a1c}
+</style>
 </head>
-<body class="v2 page-gut-health" data-guide="gut"><a class="skip-link" href="#main-content">Skip to content</a>
-<nav aria-label="Main navigation" class="nav"><div class="wrap">
-<a aria-label="Wesnoski Coaching" class="brand" href="index.html"><img alt="" height="180" src="assets/logo-180.png" width="180"/><span class="brand-logo" role="img" aria-label="Wesnoski Coaching"></span></a>
-<div class="nav-links"><a href="index.html#method">The Method</a><a href="coaches.html">The Team</a><a href="reviews.html">Stories</a><a href="resources.html">Free Guides</a><a href="app.html">The App</a><a class="btn nav-apply" href="apply.html">Apply for the Rebuild</a></div></div></nav>
-<main class="mag" id="main-content" tabindex="-1"><header class="mhero mwrap"><a class="back-link" href="resources.html">← All free guides</a>
-<div class="badge">A Wesnoski Coaching guide</div><h1>Why You’re Still Bloated</h1>
-<div class="deck">Stomach acid, enzymes, bile, motility and the sequence behind our gut work.</div><p>Gut support is more than adding a probiotic. Food has to be broken down, mixed with digestive secretions, moved through the intestine and absorbed. The lining and microbial environment matter too. Our framework connects those functions with energy, nourishment and recovery before deciding what to add next.</p>
-<figure class="gv-panel gv-illustration"><figcaption>Digestion is a connected process</figcaption><svg viewbox="0 0 680 300" role="img" aria-label="The meal moves from preparation to stomach digestion, enzymes and bile, and intestinal movement and absorption" xmlns="http://www.w3.org/2000/svg"><path class="gv-route" d="M70 110 C120 110 115 205 220 205 S310 100 390 100 S480 205 590 205" fill="none" stroke="#d7b497" stroke-width="12" stroke-linecap="round"></path><path class="gv-route-light" d="M70 110 C120 110 115 205 220 205 S310 100 390 100 S480 205 590 205" fill="none" stroke="#a55a35" stroke-width="3" stroke-dasharray="8 16"></path><g fill="#fffaf3" stroke="#a55a35" stroke-width="2"><circle cx="70" cy="110" r="28"></circle><circle cx="220" cy="205" r="28"></circle><circle cx="390" cy="100" r="28"></circle><circle cx="590" cy="205" r="28"></circle></g><g fill="#a55a35" text-anchor="middle" font-family="Instrument Serif,serif" font-size="27"><text x="70" y="119">01</text><text x="220" y="214">02</text><text x="390" y="109">03</text><text x="590" y="214">04</text></g><g fill="#382c24" text-anchor="middle" font-family="Manrope,sans-serif" font-size="15"><text x="85" y="55">Prepare the meal</text><text x="220" y="265">Stomach digestion</text><text x="390" y="45">Enzymes &amp; bile</text><text x="577" y="265">Move &amp; absorb</text></g></svg></figure></header><div class="mwrap"><article class="card big" id="pattern"><div class="tab">01 of 08</div><h3>Start upstream: the meal and the foundation</h3><p>Digestion begins before food reaches the stomach. Smell, taste, chewing and nervous-system activity all participate in preparing for a meal. We begin with how you eat, as well as what you eat.</p><figure class="gv-panel"><figcaption>Follow the meal</figcaption><div class="gv-flow"><div><span class="gv-number">01</span><h4>Prepare</h4><p>Smell, taste, chew and make time to eat.</p></div><div><span class="gv-number">02</span><h4>Break down</h4><p>Stomach acid, enzymes and bile have different jobs.</p></div><div><span class="gv-number">03</span><h4>Move through</h4><p>Motility moves contents along the digestive tract.</p></div></div></figure><p>If every meal happens standing up, rushing between tasks or while distracted, begin by making one meal easier to sit down for. Chew comfortably and give yourself enough time to eat. These are practical foundations, not a claim that chewing will resolve every gut condition.</p><p>MARCH also asks whether the person has the energy and nutritional foundation for more demanding work. Food restriction, poor sleep, low iron or other relevant deficiencies can change what is tolerable. We address that foundation in the M phase before moving into more intensive gut work.</p><p>This does not mean ignoring gut symptoms until a calendar date. It means choosing the order with the whole person in view. Severe pain, bleeding, persistent vomiting or a significant deterioration needs timely assessment rather than waiting through a coaching phase.</p></article><article class="card big" id="record"><div class="tab">02 of 08</div><h3>Stomach acid and protein digestion</h3><p>Stomach acid helps create the environment in which pepsin works on protein. The stomach also mixes the meal before moving contents onward. We start here because digestion begins well before food reaches the lower gut.</p><figure class="gv-panel"><figcaption>The stomach stage</figcaption><div class="gv-flow"><div><span class="gv-number">01</span><h4>Acid</h4><p>Creates the environment in which pepsin works.</p></div><div><span class="gv-number">02</span><h4>Pepsin</h4><p>Acts on protein.</p></div><div><span class="gv-number">03</span><h4>Mixing</h4><p>The stomach mixes the meal before moving it onward.</p></div></div></figure><p>We review the meal pattern, early fullness, upper-abdominal discomfort, reflux history, medication and previous diagnoses. Those observations help form questions; they cannot establish low stomach acid by themselves.</p><p>We consider betaine HCl with pepsin for selected acid and protein-digestion support, and apple cider vinegar in appropriate circumstances. Neither establishes a diagnosis, and neither is something everyone with bloating needs.</p><p>Active gastritis, ulcers and acid-suppressing medication can rule out acid support. We do not instruct readers to keep increasing acid until it burns or to counteract a prescription without coordination.</p><p>It helps to distinguish the stomach stage from the later stages of digestion. If a plan keeps adding lower-gut products while overlooking the upper-GI history, it may be asking the wrong question.</p></article><article class="card big" id="first-steps"><div class="tab">03 of 08</div><h3>Enzymes and bile have different jobs</h3><p>Digestive enzymes act on different components of food. Proteases act on proteins, lipases on fats and amylases on starches. The pancreas contributes enzymes and bicarbonate to the small intestine. Bicarbonate helps neutralize the acidic contents leaving the stomach.</p><figure class="gv-panel"><figcaption>Different jobs. Different questions.</figcaption><div class="gv-tiles"><div class="gv-tile"><span class="gv-number">01</span><h4>Proteases</h4><p>Act on proteins.</p></div><div class="gv-tile"><span class="gv-number">02</span><h4>Lipases</h4><p>Act on fats.</p></div><div class="gv-tile"><span class="gv-number">03</span><h4>Amylases</h4><p>Act on starches.</p></div><div class="gv-tile"><span class="gv-number">04</span><h4>Bile</h4><p>Disperses dietary fats so they can be processed and absorbed.</p></div></div></figure><p>Bile is made by the liver and stored and released by the gallbladder. It helps disperse dietary fats so they can be processed and absorbed. Our framework therefore considers the fat-digestion picture separately from the protein-digestion picture.</p><p>We consider digestive enzymes, selected bile support and the meal itself. Ox bile and TUDCA have different uses; floating stools or discomfort alone do not establish that you need either.</p><p>Previous gallbladder surgery, pale or oily stools, meal-related pain, medication and existing diagnoses change the assessment. Your plan explains what each digestive support is intended to address and how we will monitor tolerance. You may not need acid, enzymes and bile support together.</p></article><article class="card big" id="systems"><div class="tab">04 of 08</div><h3>Motility, the MMC and prokinetics</h3><p>Breaking food down and moving it through are separate functions. Peristalsis moves contents along the digestive tract. The migrating motor complex, or MMC, is a pattern of movement that occurs between meals in the upper digestive tract. We pay close attention to this movement between meals.</p><figure class="gv-panel"><figcaption>Digestion and movement are separate functions</figcaption><div class="gv-tiles"><div class="gv-tile"><span class="gv-number">01</span><h4>Digestion</h4><p>Breaking food down.</p></div><div class="gv-tile"><span class="gv-number">02</span><h4>Peristalsis</h4><p>Moving contents along the tract.</p></div><div class="gv-tile"><span class="gv-number">03</span><h4>MMC</h4><p>Movement between meals in the upper digestive tract.</p></div><div class="gv-tile"><span class="gv-number">04</span><h4>Motility review</h4><p>Frequency, consistency, straining and incomplete emptying.</p></div></div></figure><p>Our review includes stool consistency, straining, incomplete emptying, frequency and the person’s usual meal rhythm. Someone can have a bowel movement every day and still report difficult or incomplete evacuation. More fibre does not answer every motility question.</p><p>Prokinetics are agents used to support gastrointestinal movement. Supporting motility is different from softening stool or repeatedly using a laxative. Options include ginger-based support and, through the appropriate clinician, prescription prokinetics. The choice depends on the problem being addressed and the person’s circumstances.</p><p>Meal structure, adequate food, appropriate fluids, daily movement and recovery are part of this layer. Meal spacing is considered in relation to the whole case; it should not become a reason to under-eat or ignore medication-related food needs.</p><p>We continue to support motility after targeted gut treatment. That is why our gut work does not end the moment an antimicrobial course ends. The long-term routine and the original contributors still need attention.</p></article><article class="card big" id="march"><div class="tab">05 of 08</div><h3>The lining and the microbial picture</h3><p>The intestinal lining is an active barrier involved in absorption and interaction with the contents of the gut. We consider mucosal support alongside digestive function and the microbial picture.</p><p>Zinc carnosine, glutamine, DGL and slippery elm serve different purposes at different stages. We consider zinc carnosine particularly for the gastric lining, and glutamine during repair and transition work. These products do not all do the same job and should not be combined because their labels say “gut health.”</p><p>Targeted antimicrobial work is another category. It belongs to a selected case and a defined question, with a plan for tolerance and follow-up. We support the terrain first, then use targeted antimicrobial treatment if needed. Bloating alone is not a reason to assume an infection or start a kill protocol.</p><p>The rebuilding discussion includes food tolerance, microbial diversity and the ability to maintain regular meals. A worsening response needs reassessment; calling every flare “die-off” can conceal that the intervention is unsuitable.</p></article><article class="card big" id="attempts"><div class="tab">06 of 08</div><h3>How this fits into MARCH</h3><p>M, mitochondria: establish the energy and nourishment foundation. We review relevant iron and nutrient findings, thyroid context, sleep and the ability to sustain the routine.</p><figure class="gv-panel"><figcaption>The MARCH sequence</figcaption><div class="gv-flow"><div><span class="gv-number">01</span><h4>M</h4><p>Mitochondria · energy and nourishment</p></div><div><span class="gv-number">02</span><h4>A</h4><p>Absorption &amp; detox · digestion and selected treatment</p></div><div><span class="gv-number">03</span><h4>R</h4><p>Resilience · recovery and rebuilding</p></div><div><span class="gv-number">04</span><h4>C</h4><p>Cycle &amp; signal · hormonal context</p></div><div><span class="gv-number">05</span><h4>H</h4><p>Healthspan &amp; hypertrophy · strength and capacity</p></div></div></figure><p>A, absorption and detox: examine digestion, acid and enzyme support where appropriate, bile, bowel movement, relevant gut findings and any selected targeted treatment. The content of this phase depends on the case.</p><p>R, resilience: strengthen recovery, nervous-system tolerance and the longer-term routine. Rebuilding tools such as glutamine and probiotics may fit here or during the transition from A to R, depending on the individual plan.</p><p>C, cycle and signal: bring relevant thyroid and sex-hormone context into the plan once the preceding foundation is workable. Cycle timing is part of interpreting the information.</p><p>H, healthspan and hypertrophy: build strength, capacity and sustainable habits while continuing to monitor the earlier concerns.</p><p>We use relevant results, trajectory and tolerance to decide when to move on, rather than elapsed time alone. A concerning medical finding needs investigation or treatment without waiting for a coaching phase.</p></article><article class="card big" id="testing"><div class="tab">07 of 08</div><h3>Why “more gut supplements” can miss the problem</h3><p>A probiotic does not replace stomach acid, digestive enzymes, bile or motility. That is the distinction behind our sequence. The question is what the person needs the next intervention to do.</p><p>Probiotic selection includes the strain, indication, phase and tolerance. S. boulardii and bacterial probiotics are different tools, with different timing around targeted treatment. The timing should be explained in the individual plan rather than assumed from the product category alone.</p><p>Prebiotics also need context. We may introduce PHGG gradually, then consider other fibres according to tolerance. Fermented foods are similarly selected rather than compulsory.</p><p>Restriction needs a next step. If a food is removed, record the reason and the plan for reassessment or reintroduction. Repeatedly removing more foods without a clear response can make nourishment harder and obscure the original problem.</p></article><article class="card big" id="personalised"><div class="tab">08 of 08</div><h3>What to do with the framework</h3><p>Start by listing what you are currently taking and why: acid support, enzymes, bile support, motility support, probiotics, antimicrobials or lining support. If you cannot explain the purpose of an item, that is a useful question for the plan review. Do not change a prescribed medicine from this exercise.</p><figure class="gv-panel"><figcaption>Bring the response, not just the product list</figcaption><div class="gv-tiles"><div class="gv-tile"><span class="gv-number">01</span><h4>What are you using?</h4><p>Name each item and its purpose.</p></div><div class="gv-tile"><span class="gv-number">02</span><h4>What changed?</h4><p>Connect the response to meals, symptoms and bowel function.</p></div><div class="gv-tile"><span class="gv-number">03</span><h4>What fits the phase?</h4><p>Review readiness, tolerance and the wider picture.</p></div><div class="gv-tile"><span class="gv-number">04</span><h4>When do we review?</h4><p>Know what progress would look like and when to change direction.</p></div></div></figure><p>Keep a short record of meals, symptom timing, bowel function and what changes when you add or remove an optional intervention. Use the record to connect the response with the systems and sequence we have covered.</p><p>Bring the response to previous attempts into the next decision. Did a product change bowel frequency but leave the meal discomfort unchanged? Did increased fibre make eating harder? Did symptoms return after a treatment ended? These distinctions help define what needs review instead of repeating the same stack.</p><p>A personalized Wesnoski plan explains the starting point, the role of each selected tool, how it fits with the phase, what progress would look like and when we would change direction. That is the difference between receiving a product list and understanding your plan.</p></article></div><section class="mcta"><div class="mwrap"><p>If you have tried changing foods or adding supplements and still do not have a clear plan, we can review your digestion, bowel pattern, energy and previous attempts together.</p><a class="btn js-apply" data-guide="gut" href="apply.html">Apply for the Rebuild</a></div></section></main>
-<footer><div class="wrap"><div class="cols">
-<div><a aria-label="Wesnoski Coaching" class="brand" href="index.html"><img alt="" height="180" src="assets/logo-180.png" width="180"/><span class="brand-logo" role="img" aria-label="Wesnoski Coaching"></span></a>
-<p class="fp">1-on-1 functional health coaching for hormones, gut, energy, and the body that finally feels like yours. Built on the MARCH Method.</p></div>
-<div><h4>Practice</h4><a href="index.html#method">The Method</a><a href="coaches.html">The Team</a><a href="reviews.html">Stories</a><a href="index.html#faq">FAQ</a></div>
-<div><h4>Assess</h4><a href="resources.html">Free Guides</a><a href="app.html">The App</a><a href="assessment.html">MARCH Assessment</a><a href="calculator.html">TG:HDL Calculator</a><a href="apply.html">Apply</a></div>
-<div><h4>Contact</h4><a href="mailto:farren@wesnoskicoaching.com">farren@wesnoskicoaching.com</a><a href="https://wesnoskicoaching.github.io/links/">All our links</a><span class="location">Langley, BC</span></div>
+<body>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <div class="navin">
+    <a class="brand" href="index.html"><img src="assets/logo-180.png" alt="" width="26" height="26">Wesnoski Coaching</a>
+    <nav class="links" id="navlinks" aria-label="Main"><a href="index.html#method">The method</a><a href="coaches.html">Coaches</a><a href="reviews.html">Stories</a><a href="resources.html">Free guides</a><a href="app.html">The app</a></nav>
+    <a class="btn" href="apply.html">Tell us your story</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="navlinks" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+<main>
+<section class="ph" aria-labelledby="h1">
+  <img src="https://images.unsplash.com/photo-1530173660394-4047e55984d1?w=2400&q=80&auto=format&fit=crop" alt="A quiet lake at dusk with misty hills and trees" fetchpriority="high">
+  <div class="wrap in">
+    <div class="kick rise"><a class="ul" href="resources.html">&larr; All free guides</a><span>A Wesnoski Coaching guide &middot; 8 chapters</span></div>
+    <h1 id="h1" class="serif rise d1">Why You’re Still Bloated</h1>
+    <p class="sub rise d2">Stomach acid, enzymes, bile, motility and the sequence behind our gut work.</p>
+    
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="lead"><p>Gut support is more than adding a probiotic. Food has to be broken down, mixed with digestive secretions, moved through the intestine and absorbed. The lining and microbial environment matter too. Our framework connects those functions with energy, nourishment and recovery before deciding what to add next.</p><figure class="route rv"><figcaption>Digestion is a connected process</figcaption><svg viewbox="0 0 680 300" role="img" aria-label="The meal moves from preparation to stomach digestion, enzymes and bile, and intestinal movement and absorption" xmlns="http://www.w3.org/2000/svg"><path class="gv-route" d="M70 110 C120 110 115 205 220 205 S310 100 390 100 S480 205 590 205" fill="none" stroke="#e3c3a4" stroke-width="12" stroke-linecap="round"></path><path class="gv-route-light" d="M70 110 C120 110 115 205 220 205 S310 100 390 100 S480 205 590 205" fill="none" stroke="#b86a4d" stroke-width="3" stroke-dasharray="8 16"></path><g fill="#fbf6ef" stroke="#b86a4d" stroke-width="2"><circle cx="70" cy="110" r="28"></circle><circle cx="220" cy="205" r="28"></circle><circle cx="390" cy="100" r="28"></circle><circle cx="590" cy="205" r="28"></circle></g><g fill="#b86a4d" text-anchor="middle" font-family="Fraunces,serif" font-size="27"><text x="70" y="119">01</text><text x="220" y="214">02</text><text x="390" y="109">03</text><text x="590" y="214">04</text></g><g fill="#22170f" text-anchor="middle" font-family="Hanken Grotesk,sans-serif" font-size="15"><text x="85" y="55">Prepare the meal</text><text x="220" y="265">Stomach digestion</text><text x="390" y="45">Enzymes &amp; bile</text><text x="577" y="265">Move &amp; absorb</text></g></svg></figure></section>
+  <div class="body">
+    <nav class="rail" aria-label="Chapters"><small>In this guide</small><a href="#pattern" data-id="pattern"><span>01</span>Start upstream: the meal and the foundation</a><a href="#record" data-id="record"><span>02</span>Stomach acid and protein digestion</a><a href="#first-steps" data-id="first-steps"><span>03</span>Enzymes and bile have different jobs</a><a href="#systems" data-id="systems"><span>04</span>Motility, the MMC and prokinetics</a><a href="#march" data-id="march"><span>05</span>The lining and the microbial picture</a><a href="#attempts" data-id="attempts"><span>06</span>How this fits into MARCH</a><a href="#testing" data-id="testing"><span>07</span>Why “more gut supplements” can miss the problem</a><a href="#personalised" data-id="personalised"><span>08</span>What to do with the framework</a></nav>
+    <article><section class="chap" id="pattern" aria-labelledby="t-pattern"><div class="cn rv"><span class="serif">01</span> of 08</div><h2 id="t-pattern" class="rv">Start upstream: the meal and the foundation</h2><p class="first">Digestion begins before food reaches the stomach. Smell, taste, chewing and nervous-system activity all participate in preparing for a meal. We begin with how you eat, as well as what you eat.</p><figure class="gv-panel rv"><figcaption>Follow the meal</figcaption><div class="gv-flow"><div><span class="gv-number">01</span><h3>Prepare</h3><p>Smell, taste, chew and make time to eat.</p></div><div><span class="gv-number">02</span><h3>Break down</h3><p>Stomach acid, enzymes and bile have different jobs.</p></div><div><span class="gv-number">03</span><h3>Move through</h3><p>Motility moves contents along the digestive tract.</p></div></div></figure><p>If every meal happens standing up, rushing between tasks or while distracted, begin by making one meal easier to sit down for. Chew comfortably and give yourself enough time to eat. These are practical foundations, not a claim that chewing will resolve every gut condition.</p><p>MARCH also asks whether the person has the energy and nutritional foundation for more demanding work. Food restriction, poor sleep, low iron or other relevant deficiencies can change what is tolerable. We address that foundation in the M phase before moving into more intensive gut work.</p><p>This does not mean ignoring gut symptoms until a calendar date. It means choosing the order with the whole person in view. Severe pain, bleeding, persistent vomiting or a significant deterioration needs timely assessment rather than waiting through a coaching phase.</p></section><section class="chap" id="record" aria-labelledby="t-record"><div class="cn rv"><span class="serif">02</span> of 08</div><h2 id="t-record" class="rv">Stomach acid and protein digestion</h2><p class="first">Stomach acid helps create the environment in which pepsin works on protein. The stomach also mixes the meal before moving contents onward. We start here because digestion begins well before food reaches the lower gut.</p><figure class="gv-panel rv"><figcaption>The stomach stage</figcaption><div class="gv-flow"><div><span class="gv-number">01</span><h3>Acid</h3><p>Creates the environment in which pepsin works.</p></div><div><span class="gv-number">02</span><h3>Pepsin</h3><p>Acts on protein.</p></div><div><span class="gv-number">03</span><h3>Mixing</h3><p>The stomach mixes the meal before moving it onward.</p></div></div></figure><p>We review the meal pattern, early fullness, upper-abdominal discomfort, reflux history, medication and previous diagnoses. Those observations help form questions; they cannot establish low stomach acid by themselves.</p><p>We consider betaine HCl with pepsin for selected acid and protein-digestion support, and apple cider vinegar in appropriate circumstances. Neither establishes a diagnosis, and neither is something everyone with bloating needs.</p><p>Active gastritis, ulcers and acid-suppressing medication can rule out acid support. We do not instruct readers to keep increasing acid until it burns or to counteract a prescription without coordination.</p><p>It helps to distinguish the stomach stage from the later stages of digestion. If a plan keeps adding lower-gut products while overlooking the upper-GI history, it may be asking the wrong question.</p></section><section class="chap" id="first-steps" aria-labelledby="t-first-steps"><div class="cn rv"><span class="serif">03</span> of 08</div><h2 id="t-first-steps" class="rv">Enzymes and bile have different jobs</h2><p class="first">Digestive enzymes act on different components of food. Proteases act on proteins, lipases on fats and amylases on starches. The pancreas contributes enzymes and bicarbonate to the small intestine. Bicarbonate helps neutralize the acidic contents leaving the stomach.</p><figure class="gv-panel rv"><figcaption>Different jobs. Different questions.</figcaption><div class="gv-tiles"><div class="gv-tile"><span class="gv-number">01</span><h3>Proteases</h3><p>Act on proteins.</p></div><div class="gv-tile"><span class="gv-number">02</span><h3>Lipases</h3><p>Act on fats.</p></div><div class="gv-tile"><span class="gv-number">03</span><h3>Amylases</h3><p>Act on starches.</p></div><div class="gv-tile"><span class="gv-number">04</span><h3>Bile</h3><p>Disperses dietary fats so they can be processed and absorbed.</p></div></div></figure><p>Bile is made by the liver and stored and released by the gallbladder. It helps disperse dietary fats so they can be processed and absorbed. Our framework therefore considers the fat-digestion picture separately from the protein-digestion picture.</p><p>We consider digestive enzymes, selected bile support and the meal itself. Ox bile and TUDCA have different uses; floating stools or discomfort alone do not establish that you need either.</p><p>Previous gallbladder surgery, pale or oily stools, meal-related pain, medication and existing diagnoses change the assessment. Your plan explains what each digestive support is intended to address and how we will monitor tolerance. You may not need acid, enzymes and bile support together.</p></section><section class="chap" id="systems" aria-labelledby="t-systems"><div class="cn rv"><span class="serif">04</span> of 08</div><h2 id="t-systems" class="rv">Motility, the MMC and prokinetics</h2><p class="first">Breaking food down and moving it through are separate functions. Peristalsis moves contents along the digestive tract. The migrating motor complex, or MMC, is a pattern of movement that occurs between meals in the upper digestive tract. We pay close attention to this movement between meals.</p><figure class="gv-panel rv"><figcaption>Digestion and movement are separate functions</figcaption><div class="gv-tiles"><div class="gv-tile"><span class="gv-number">01</span><h3>Digestion</h3><p>Breaking food down.</p></div><div class="gv-tile"><span class="gv-number">02</span><h3>Peristalsis</h3><p>Moving contents along the tract.</p></div><div class="gv-tile"><span class="gv-number">03</span><h3>MMC</h3><p>Movement between meals in the upper digestive tract.</p></div><div class="gv-tile"><span class="gv-number">04</span><h3>Motility review</h3><p>Frequency, consistency, straining and incomplete emptying.</p></div></div></figure><p>Our review includes stool consistency, straining, incomplete emptying, frequency and the person’s usual meal rhythm. Someone can have a bowel movement every day and still report difficult or incomplete evacuation. More fibre does not answer every motility question.</p><p>Prokinetics are agents used to support gastrointestinal movement. Supporting motility is different from softening stool or repeatedly using a laxative. Options include ginger-based support and, through the appropriate clinician, prescription prokinetics. The choice depends on the problem being addressed and the person’s circumstances.</p><p>Meal structure, adequate food, appropriate fluids, daily movement and recovery are part of this layer. Meal spacing is considered in relation to the whole case; it should not become a reason to under-eat or ignore medication-related food needs.</p><p>We continue to support motility after targeted gut treatment. That is why our gut work does not end the moment an antimicrobial course ends. The long-term routine and the original contributors still need attention.</p></section><section class="chap" id="march" aria-labelledby="t-march"><div class="cn rv"><span class="serif">05</span> of 08</div><h2 id="t-march" class="rv">The lining and the microbial picture</h2><p class="first">The intestinal lining is an active barrier involved in absorption and interaction with the contents of the gut. We consider mucosal support alongside digestive function and the microbial picture.</p><p>Zinc carnosine, glutamine, DGL and slippery elm serve different purposes at different stages. We consider zinc carnosine particularly for the gastric lining, and glutamine during repair and transition work. These products do not all do the same job and should not be combined because their labels say “gut health.”</p><p>Targeted antimicrobial work is another category. It belongs to a selected case and a defined question, with a plan for tolerance and follow-up. We support the terrain first, then use targeted antimicrobial treatment if needed. Bloating alone is not a reason to assume an infection or start a kill protocol.</p><p>The rebuilding discussion includes food tolerance, microbial diversity and the ability to maintain regular meals. A worsening response needs reassessment; calling every flare “die-off” can conceal that the intervention is unsuitable.</p></section><section class="chap" id="attempts" aria-labelledby="t-attempts"><div class="cn rv"><span class="serif">06</span> of 08</div><h2 id="t-attempts" class="rv">How this fits into MARCH</h2><p class="first">M, mitochondria: establish the energy and nourishment foundation. We review relevant iron and nutrient findings, thyroid context, sleep and the ability to sustain the routine.</p><figure class="gv-panel rv march-fig"><figcaption>The MARCH sequence</figcaption><div class="gv-flow"><div><span class="gv-number">01</span><h3>M</h3><p>Mitochondria · energy and nourishment</p></div><div><span class="gv-number">02</span><h3>A</h3><p>Absorption &amp; detox · digestion and selected treatment</p></div><div><span class="gv-number">03</span><h3>R</h3><p>Resilience · recovery and rebuilding</p></div><div><span class="gv-number">04</span><h3>C</h3><p>Cycle &amp; signal · hormonal context</p></div><div><span class="gv-number">05</span><h3>H</h3><p>Healthspan &amp; hypertrophy · strength and capacity</p></div></div></figure><p>A, absorption and detox: examine digestion, acid and enzyme support where appropriate, bile, bowel movement, relevant gut findings and any selected targeted treatment. The content of this phase depends on the case.</p><p>R, resilience: strengthen recovery, nervous-system tolerance and the longer-term routine. Rebuilding tools such as glutamine and probiotics may fit here or during the transition from A to R, depending on the individual plan.</p><p>C, cycle and signal: bring relevant thyroid and sex-hormone context into the plan once the preceding foundation is workable. Cycle timing is part of interpreting the information.</p><p>H, healthspan and hypertrophy: build strength, capacity and sustainable habits while continuing to monitor the earlier concerns.</p><p>We use relevant results, trajectory and tolerance to decide when to move on, rather than elapsed time alone. A concerning medical finding needs investigation or treatment without waiting for a coaching phase.</p></section><section class="chap" id="testing" aria-labelledby="t-testing"><div class="cn rv"><span class="serif">07</span> of 08</div><h2 id="t-testing" class="rv">Why “more gut supplements” can miss the problem</h2><p class="first">A probiotic does not replace stomach acid, digestive enzymes, bile or motility. That is the distinction behind our sequence. The question is what the person needs the next intervention to do.</p><p>Probiotic selection includes the strain, indication, phase and tolerance. S. boulardii and bacterial probiotics are different tools, with different timing around targeted treatment. The timing should be explained in the individual plan rather than assumed from the product category alone.</p><p>Prebiotics also need context. We may introduce PHGG gradually, then consider other fibres according to tolerance. Fermented foods are similarly selected rather than compulsory.</p><p>Restriction needs a next step. If a food is removed, record the reason and the plan for reassessment or reintroduction. Repeatedly removing more foods without a clear response can make nourishment harder and obscure the original problem.</p></section><section class="chap" id="personalised" aria-labelledby="t-personalised"><div class="cn rv"><span class="serif">08</span> of 08</div><h2 id="t-personalised" class="rv">What to do with the framework</h2><p class="first">Start by listing what you are currently taking and why: acid support, enzymes, bile support, motility support, probiotics, antimicrobials or lining support. If you cannot explain the purpose of an item, that is a useful question for the plan review. Do not change a prescribed medicine from this exercise.</p><figure class="gv-panel rv"><figcaption>Bring the response, not just the product list</figcaption><div class="gv-tiles"><div class="gv-tile"><span class="gv-number">01</span><h3>What are you using?</h3><p>Name each item and its purpose.</p></div><div class="gv-tile"><span class="gv-number">02</span><h3>What changed?</h3><p>Connect the response to meals, symptoms and bowel function.</p></div><div class="gv-tile"><span class="gv-number">03</span><h3>What fits the phase?</h3><p>Review readiness, tolerance and the wider picture.</p></div><div class="gv-tile"><span class="gv-number">04</span><h3>When do we review?</h3><p>Know what progress would look like and when to change direction.</p></div></div></figure><p>Keep a short record of meals, symptom timing, bowel function and what changes when you add or remove an optional intervention. Use the record to connect the response with the systems and sequence we have covered.</p><p>Bring the response to previous attempts into the next decision. Did a product change bowel frequency but leave the meal discomfort unchanged? Did increased fibre make eating harder? Did symptoms return after a treatment ended? These distinctions help define what needs review instead of repeating the same stack.</p><p>A personalized Wesnoski plan explains the starting point, the role of each selected tool, how it fits with the phase, what progress would look like and when we would change direction. That is the difference between receiving a product list and understanding your plan.</p></section></article>
+  </div>
 </div>
-<p class="legal">Wesnoski Coaching provides health and performance coaching for educational purposes. Services are not medical advice, diagnosis, or treatment and are not a substitute for care from a licensed physician. Client results shared on this site are individual experiences and are not typical or guaranteed. Never start, stop, or change prescription medication without your physician. © 2026 Wesnoski Coaching Inc. All Rights Reserved.</p>
-<div class="foot-legal-links"><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="disclaimer.html">Medical Disclaimer</a></div>
-</div></footer>
-<script>
+
+<section class="more" aria-labelledby="h-more">
+  <div class="wrap">
+    <h2 id="h-more" class="serif rv">Keep reading</h2>
+    <div class="row"><a class="rv" href="jimmy-gi-map.html" style="background:#9b4f35"><span>Gut &middot; By Jimmy</span><b>The GI-MAP Guide</b><span>Read the guide &rarr;</span></a><a class="rv" href="iron-protocol.html" style="background:var(--olive)"><span>Bloodwork &middot; By Farren</span><b>The Complete Iron Protocol</b><span>Read the guide &rarr;</span></a><a class="rv" href="metabolic-panel.html" style="background:#5f6b4e"><span>Bloodwork &middot; By Farren</span><b>The Metabolic Panel Cheat Sheet</b><span>Read the guide &rarr;</span></a></div>
+  </div>
+</section>
+
+<section class="close plain" aria-labelledby="h-close">
+  
+  <div class="wrap in">
+    <h2 id="h-close" class="serif">Tell us your story</h2>
+    <p>If you have tried changing foods or adding supplements and still do not have a clear plan, we can review your digestion, bowel pattern, energy and previous attempts together.</p>
+    <a class="btn light" href="apply.html">Tell us your story <span>&rarr;</span></a>
+    <small><a class="ul" href="assessment.html">Or take the free assessment</a></small>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a class="brand" href="index.html" style="color:var(--on)"><img src="assets/logo-180.png" alt="" width="26" height="26">Wesnoski Coaching</a><p style="margin-top:10px;max-width:30ch">One-on-one health coaching for women and men. Langley, BC.</p></div>
+      <div><h3>Practice</h3><a href="index.html#method">The MARCH Method</a><a href="coaches.html">Coaches</a><a href="reviews.html">Stories</a><a href="app.html">The app</a></div>
+      <div><h3>Free tools</h3><a href="resources.html">Free guides</a><a href="assessment.html">MARCH Assessment</a><a href="calculator.html">TG:HDL Calculator</a><a href="apply.html">Apply</a></div>
+      <div><h3>Contact</h3><a href="mailto:farren@wesnoskicoaching.com">farren@wesnoskicoaching.com</a><a href="https://wesnoskicoaching.github.io/links/">All our links</a></div>
+    </div>
+    <div class="legal">
+      <p style="max-width:70ch">Wesnoski Coaching provides health and performance coaching for educational purposes. Services are not medical advice, diagnosis, or treatment. Client results are individual experiences and are not typical or guaranteed. &copy; 2026 Wesnoski Coaching Inc.</p>
+      <p style="opacity:.7">Photo by Mukul Joshi on Unsplash.</p>
+      <div class="foot-legal-links"><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="disclaimer.html">Medical disclaimer</a></div>
+    </div>
+  </div>
+</footer><script>
 (function(){
-  var guide = document.body.getAttribute("data-guide") || "unknown";
-  function send(name, extra){
-    if (!window.wcConsent || !window.wcConsent.allowsTracking()) return;
-    var p = Object.assign({guide: guide}, extra || {});
-    if (window.gtag) gtag("event", name, p);
-    /* GA4 keeps the guide label. Meta gets the event only, no topic. */
-    if (window.fbq)  fbq("trackCustom", name);
-  }
-  /* who clicks through to the application, and from which guide */
-  document.querySelectorAll("a.js-apply").forEach(function(a){
-    a.addEventListener("click", function(){ send("guide_apply_click"); });
-  });
-  /* who actually finishes the guide, fires once at 75 percent */
-  var fired = false;
-  window.addEventListener("scroll", function(){
-    if (fired) return;
-    var h = document.documentElement.scrollHeight - window.innerHeight;
-    if (h > 0 && (window.scrollY / h) >= 0.75){ fired = true; send("guide_read_75"); }
-  }, {passive:true});
+const nav=document.getElementById('nav'),ph=document.querySelector('.ph'),img=ph&&ph.querySelector(':scope>img');
+function f(){const y=scrollY;nav.classList.toggle('scrolled',y>(ph?ph.offsetHeight-80:10));}
+addEventListener('scroll',f,{passive:true});f();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+(function(){const n=document.getElementById('nav'),b=n&&n.querySelector('.menu');if(!b)return;function set(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',String(o));b.setAttribute('aria-label',o?'Close menu':'Menu')}b.addEventListener('click',()=>set(!n.classList.contains('open')));n.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>set(false)));addEventListener('keydown',ev=>{if(ev.code==='Escape'&&n.classList.contains('open')){set(false);b.focus()}})})();
+let pend=0;function sweep(){pend=0;document.querySelectorAll('.rv:not(.in)').forEach(el=>{if(el.getBoundingClientRect().top<innerHeight*1.05){el.classList.add('in');io.unobserve(el)}})}
+addEventListener('scroll',()=>{if(!pend)pend=requestAnimationFrame(sweep)},{passive:true});setTimeout(sweep,60);addEventListener('scrollend',sweep);let tm;addEventListener('scroll',()=>{clearTimeout(tm);tm=setTimeout(sweep,90)},{passive:true});
 })();
 </script>
-<script defer="" src="assets/nav.js"></script>
-<script defer src="assets/site.js?v=1795052430"></script>
-<script src="ui/pages.js?v=1795052430"></script>
-<script src="ui/guide.js?v=1795052430"></script>
-<script src="ui/fx.js?v=1795052430"></script>
+<script>
+(function(){
+const prog=document.getElementById('prog'),art=document.querySelector('article'),links=[...document.querySelectorAll('.rail a')],chs=[...document.querySelectorAll('.chap')];
+function f(){const r=art.getBoundingClientRect(),t=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));prog.style.setProperty('--pr',t);
+  let cur=chs[0].id;chs.forEach(c=>{if(c.getBoundingClientRect().top<innerHeight*.35)cur=c.id});links.forEach(a=>a.classList.toggle('on',a.dataset.id===cur));
+  const on=document.querySelector('.rail a.on');if(on){const rl=on.closest('.rail');if(rl&&rl.scrollHeight>rl.clientHeight+2){const d=on.offsetTop-rl.scrollTop;if(d<0||d>rl.clientHeight-on.offsetHeight)rl.scrollTop=on.offsetTop-rl.clientHeight/2;}}}
+addEventListener('scroll',f,{passive:true});f();
+const checks=[...document.querySelectorAll('.readiness-checks input')],count=document.querySelector('.check-count');
+checks.forEach(c=>c.addEventListener('change',()=>{if(count)count.textContent=checks.filter(x=>x.checked).length+' of '+checks.length+' items checked'}));
+})();
+</script>
+<script defer src="wc-gate.js"></script>
 </body>
 </html>

@@ -1,9 +1,8 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>The Metabolic Panel Cheat Sheet | Wesnoski Coaching</title>
 <meta content="Glucose, A1C, insulin and lipids can add different pieces to the picture. Here is how we use the context without turning a coaching target into a diagnosis." name="description"/>
 <meta content="article" property="og:type"/>
@@ -16,64 +15,422 @@
 <link href="assets/favicon.ico" rel="icon" sizes="any"/>
 <link href="assets/logo-32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="assets/logo-180.png" rel="apple-touch-icon"/>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&amp;family=Instrument+Serif:ital@0;1&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="assets/base.css?v=20261112" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <script src="assets/consent.js"></script>
-<link href="assets/guide.css?v=20261112" rel="stylesheet"/>
-<link href="assets/site.css?v=20261112" rel="stylesheet"/><link href="assets/guide-review.css" rel="stylesheet"/><link rel="stylesheet" href="assets/guide-visuals.css">
-<script defer src="assets/guide-visuals.js"></script>
-<link rel="stylesheet" href="ui/shell.css?v=1795052430"/>
-<link rel="stylesheet" href="ui/fx.css?v=1795052430"/>
-<link rel="stylesheet" href="ui/pages.css?v=1795052430"/>
-<link rel="stylesheet" href="ui/guide.css?v=1795052430"/>
-<script src="ui/shell.js?v=1795052430"></script>
+<style id="cc-trail">
+.cc{position:fixed;left:16px;right:16px;bottom:16px;z-index:200;display:flex;justify-content:center;opacity:0;transform:translateY(12px);transition:opacity .3s,transform .3s}
+.cc.on{opacity:1;transform:none}
+.cc-in{max-width:760px;width:100%;display:flex;gap:18px;align-items:center;flex-wrap:wrap;background:#1f2a1c;color:#f6ecdf;border-radius:18px;padding:18px 20px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.cc-t{flex:1 1 320px;font-size:14px;line-height:1.5;margin:0}
+.cc-t a{color:#e8b04a;border-bottom:1px solid currentColor}
+.cc-b{display:flex;gap:10px}
+.cc .btn{padding:10px 20px;border-radius:999px;font:500 14px/1 'Hanken Grotesk',sans-serif;cursor:pointer;border:1px solid #e8b04a}
+.cc .cc-yes{background:#e8b04a;color:#1f2a1c}
+.cc .cc-no{background:transparent;color:#f6ecdf;border-color:rgba(246,236,223,.4)}
+.cc .btn:focus-visible{outline:2px solid #e8b04a;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.cc{transition:none}}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bone:#efe6da; --ink:#22170f; --ink2:#6b5647; --wall:#a0573c; --wall2:#9b4f35; --wall3:#d79a7a;
+  --olive:#2c3628; --olive2:#3a4634; --sand:#e8cfb0; --on:#f6ecdf; --on2:rgba(246,236,223,.72);
+  --serif:Fraunces,"Iowan Old Style",Georgia,serif; --sans:"Hanken Grotesk",system-ui,sans-serif; --ease:cubic-bezier(.23,1,.32,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip}
+body{background:var(--bone);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1240px,calc(100% - 48px));margin:0 auto}
+.serif{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;word-spacing:.04em;font-variation-settings:"opsz" 144}
+.btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 26px;border-radius:999px;background:var(--ink);color:var(--bone);font-weight:500;font-size:15.5px;transition:gap .3s var(--ease),transform .2s}
+.btn:hover{gap:14px}.btn:active{transform:scale(.97)}
+.btn.light{background:var(--bone);color:var(--ink)}
+.ul{border-bottom:1px solid currentColor;padding-bottom:2px;font-weight:500;font-size:15.5px}
+
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:30;transition:background .4s,color .4s}
+.navin{display:flex;align-items:center;gap:30px;height:76px;padding:0 clamp(20px,3vw,44px)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:500;white-space:nowrap}
+.btn{white-space:nowrap}
+@media (max-width:420px){.navin{gap:12px}.nav .btn{padding:0 14px;font-size:13px}.brand{font-size:15px}}
+.brand img{width:26px;height:26px}
+.links{display:flex;gap:24px;margin-left:auto;font-size:15px}
+.links a{opacity:.8}.links a:hover{opacity:1}
+.nav .btn{height:42px;padding:0 18px;font-size:14.5px}
+.nav.scrolled{background:rgba(239,230,218,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.menu{display:none;align-content:center;justify-items:center;gap:5px;width:44px;height:44px;margin-right:-8px;border:0;border-radius:10px;background:none;color:inherit;cursor:pointer;padding:0}.menu span{display:block;width:20px;height:1.5px;background:currentColor;transition:transform .3s var(--ease)}.nav.open .menu span:first-child{transform:translateY(3.25px) rotate(45deg)}.nav.open .menu span:last-child{transform:translateY(-3.25px) rotate(-45deg)}.menu:focus-visible{outline:2px solid currentColor}
+@media (max-width:900px){.links{display:none}.nav .btn{margin-left:auto}.menu{display:grid}.nav.open{background:var(--bone);color:var(--ink)}.nav.open .links{display:flex;position:absolute;top:76px;left:0;right:0;flex-direction:column;gap:0;margin:0;padding:8px clamp(20px,3vw,44px) 24px;background:var(--bone);font-size:20px;box-shadow:0 12px 24px rgba(34,23,15,.08)}.nav.open .links a{padding:12px 0;opacity:1;border-bottom:1px solid rgba(34,23,15,.08)}}
+.nav{color:var(--on)}
+.nav.scrolled{color:var(--ink)}
+.ph{position:relative;min-height:min(86svh,820px);display:flex;align-items:flex-end;color:var(--on);overflow:hidden;background:var(--ink)}
+.ph>img{position:absolute;inset:-6% 0 0;width:100%;height:106%;object-fit:cover;transform:scale(1.04);animation:settle 2.4s var(--ease) both}
+@keyframes settle{from{transform:scale(1.14);opacity:.4}to{transform:scale(1.04);opacity:1}}
+.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,12,6,.7),rgba(24,12,6,.25) 55%,rgba(24,12,6,.05)),linear-gradient(180deg,rgba(24,12,6,.35),transparent 30%,transparent 55%,rgba(24,12,6,.55))}
+.ph .in{position:relative;z-index:2;padding:150px 0 clamp(48px,7vh,90px)}
+.ph .kick{display:flex;gap:16px;align-items:center;flex-wrap:wrap;font-size:15px;color:var(--on2)}
+.ph h1{font-size:clamp(50px,8vw,128px);line-height:.92;margin-top:22px;max-width:13ch}
+.ph p.sub{font-size:clamp(18px,1.6vw,22px);max-width:42ch;margin-top:22px;color:rgba(246,236,223,.92)}
+.rise{animation:rise 1.1s var(--ease) both}
+.rise.d1{animation-delay:.12s}.rise.d2{animation-delay:.24s}
+@keyframes rise{from{opacity:0;translate:0 22px}to{opacity:1;translate:0 0}}
+.rv{opacity:0;translate:0 26px;transition:opacity .9s var(--ease),translate .9s var(--ease)}
+.rv.in{opacity:1;translate:0 0}
+.close{position:relative;background:var(--wall);color:var(--on);overflow:hidden;min-height:min(100svh,860px);display:flex;align-items:center}
+.close img{position:absolute;right:max(0px,calc(50% - 640px));bottom:0;height:min(94%,860px);width:auto;max-width:none;filter:drop-shadow(0 30px 50px rgba(30,12,5,.35))}
+.close .in{position:relative;z-index:2;padding:120px 0}
+.close h2{font-size:clamp(54px,8vw,128px);line-height:.9;max-width:8ch}
+.close p{font-size:19px;max-width:34ch;margin-top:22px;color:rgba(246,236,223,.92)}
+.close .btn{margin-top:32px}
+.close small{display:block;margin-top:24px;font-size:14px;max-width:44ch;color:var(--on)}
+@media (max-width:860px){.close{align-items:flex-start}.close img{right:-10%;height:46%;opacity:.95}.close .in{padding:110px 0 46svh}}
+.close.plain{min-height:0;justify-content:center;text-align:center}.close.plain .in{display:flex;flex-direction:column;align-items:center;padding:clamp(96px,12vw,160px) 0}.close.plain h2{margin-left:auto;margin-right:auto}.close.plain p,.close.plain small{margin-left:auto;margin-right:auto}
+@media (max-width:860px){.close.plain .in{padding:96px 0}}
+.close small a+a{margin-left:18px}
+footer{background:var(--ink);color:rgba(246,236,223,.7);padding:70px 0 50px;font-size:14px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+.fgrid h4{font-weight:500;color:var(--on);font-size:14px;margin-bottom:10px}
+.fgrid a{display:block;padding:3px 0}.fgrid a:hover{color:var(--on)}
+.legal{border-top:1px solid rgba(246,236,223,.12);margin-top:44px;padding-top:22px;font-size:12.5px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.foot-legal-links{display:flex;gap:18px}
+@media (max-width:760px){.fgrid{grid-template-columns:1fr 1fr}}
+.prog{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--wall);transform-origin:left;transform:scaleX(var(--pr,0));z-index:40}
+.ph .byline{font-size:14px;color:var(--on2);margin-top:12px}
+.lead{padding:clamp(80px,9vw,130px) 0 clamp(30px,4vw,60px)}
+.lead>p{font-family:var(--serif);font-weight:300;font-size:clamp(24px,2.5vw,34px);line-height:1.3;max-width:34ch;letter-spacing:-.01em}
+.lead>p+p{margin-top:16px}
+.route{margin-top:clamp(40px,5vw,70px);background:#f6efe6;border-radius:26px;padding:clamp(20px,3vw,40px)}
+.route figcaption{font-family:var(--serif);font-size:clamp(21px,1.8vw,26px);margin-bottom:16px}
+.route svg{width:100%;height:auto;display:block;max-height:420px}
+.body{display:grid;grid-template-columns:270px minmax(0,720px);gap:clamp(40px,7vw,120px);padding:clamp(20px,3vw,40px) 0 clamp(80px,9vw,120px)}
+.rail{position:sticky;top:110px;align-self:start;display:flex;flex-direction:column;gap:2px;max-height:calc(100svh - 140px);overflow:auto}
+.rail small{font-size:13.5px;color:var(--ink2);margin-bottom:12px}
+.rail a{display:grid;grid-template-columns:30px 1fr;gap:8px;padding:8px 0 8px 16px;border-left:2px solid rgba(34,23,15,.1);font-size:14.5px;line-height:1.35;color:var(--ink2);transition:color .3s,border-color .3s}
+.rail a span{font-family:var(--serif);color:var(--wall2)}
+.rail a:hover{color:var(--ink)}
+.rail a.on{color:var(--ink);border-color:var(--wall);font-weight:500}
+.chap{padding-top:clamp(40px,5vw,70px);scroll-margin-top:90px}
+.chap+.chap{border-top:1px solid rgba(34,23,15,.1);margin-top:clamp(40px,5vw,70px)}
+.cn{font-size:14px;color:var(--ink2)}
+.cn span{color:var(--wall2);font-size:18px}
+.chap>h2{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;font-size:clamp(34px,3.6vw,54px);line-height:1.02;margin:12px 0 24px}
+.chap p{font-size:18px;line-height:1.72;color:#3a2a1f;margin-top:16px}
+.chap p.first{font-size:20.5px;line-height:1.6;color:var(--ink)}
+.chap h3,.chap h4{font-family:var(--serif);font-weight:400;font-size:clamp(23px,2vw,28px);line-height:1.15;margin-top:32px}
+.chap ul,.chap ol:not(.guide-flow):not(.estrogen-flow){margin:16px 0 0;padding:0;list-style:none}
+.chap ul li{position:relative;padding:8px 0 8px 24px;font-size:17.5px;line-height:1.6;border-bottom:1px solid rgba(34,23,15,.08)}
+.chap ul li::before{content:"";position:absolute;left:4px;top:19px;width:8px;height:8px;border-radius:50%;background:var(--wall3)}
+.chap p.gd-note,.chap p.check-note{background:var(--sand);border-radius:18px;padding:24px 24px;font-family:var(--serif);font-size:22px;line-height:1.35;color:var(--ink);margin-top:24px}
+.chap p.check-note{font-family:var(--sans);font-size:15.5px}
+.chap p.bullet,.chap p.sequence-step{position:relative;padding-left:24px;margin-top:8px}
+.chap p.bullet::before{content:"";position:absolute;left:4px;top:12px;width:8px;height:8px;border-radius:50%;background:var(--wall3)}
+.chap p.sequence-step{padding:16px 24px;background:#f6efe6;border-radius:16px;border-left:3px solid var(--wall)}
+.chap a:not(.btn){color:var(--wall2);border-bottom:1px solid currentColor}
+.chap .btn{margin-top:8px}
+/* figures from the original guides, restyled */
+.gv-panel,.reference-visual{margin:32px 0 24px}
+.gv-panel figcaption,.reference-visual figcaption{font-family:var(--serif);font-size:clamp(21px,1.8vw,26px);margin-bottom:16px;line-height:1.2}
+.gv-flow,.gv-tiles,.gv-stats,.report-halves{display:grid;gap:12px}
+.gv-flow{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.gv-tiles{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.gv-flow>div,.gv-tile,.report-halves>div{background:var(--sand);border-radius:18px;padding:24px 24px 24px;transition:transform .5s var(--ease)}
+.gv-tile,.report-halves>div{background:#f6efe6;border:1px solid rgba(34,23,15,.08)}
+.gv-flow>div:hover,.gv-tile:hover{transform:translateY(-3px)}
+.gv-number,.diagram-number{display:block;font-family:var(--serif);font-size:36px;line-height:1.05;color:var(--wall2)}
+.gv-flow h4,.gv-tile h4,.report-halves h3,.gv-timeline h4{font-family:var(--sans)!important;font-size:17px!important;font-weight:500;margin-top:12px!important;line-height:1.3!important}
+.chap .gv-flow p,.chap .gv-tile p,.chap .gv-timeline p,.report-halves p{font-size:15.5px;line-height:1.5;margin-top:8px;color:var(--ink2)}
+.march-fig .gv-flow{grid-template-columns:repeat(5,1fr);gap:8px}
+.march-fig .gv-flow>div{color:var(--on);min-height:190px;display:flex;flex-direction:column}
+.march-fig .gv-flow>div:nth-child(1){background:var(--wall)}.march-fig .gv-flow>div:nth-child(2){background:var(--olive)}.march-fig .gv-flow>div:nth-child(3){background:#8a5a3f}.march-fig .gv-flow>div:nth-child(4){background:#5f6b4e}.march-fig .gv-flow>div:nth-child(5){background:var(--wall2)}
+.march-fig .gv-number{display:none}
+.march-fig .gv-flow h4{font-family:var(--serif)!important;font-weight:300;font-size:64px!important;line-height:.9!important;margin:0!important;flex:1}
+.chap .march-fig .gv-flow p{color:rgba(246,236,223,.9);font-size:14px}
+.gv-stats{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.gv-stats>div{background:var(--olive);color:var(--on);border-radius:18px;padding:24px}
+.gv-stats strong{font-family:var(--serif);font-weight:300;font-size:48px;line-height:1}
+.chap .gv-stats p{color:var(--on2);margin-top:8px;font-size:15px}
+.chap p.gv-caption{font-size:14.5px;color:var(--ink2);margin-top:12px}
+.gv-timeline{display:grid;gap:0;border-left:2px solid var(--wall3);margin-left:8px}
+.gv-timeline>section{position:relative;padding:4px 0 24px 24px}
+.gv-timeline>section::before{content:"";position:absolute;left:-7px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--wall)}
+.gv-timeline .gv-number{font-family:var(--sans);font-size:13.5px;font-weight:500;color:var(--wall2);text-transform:none}
+.gv-timeline h4{margin-top:4px!important}
+.gv-bars{display:grid;gap:16px;background:#f6efe6;border-radius:18px;padding:24px}
+.gv-bar-label{display:flex;justify-content:space-between;font-size:15px;color:var(--ink2)}
+.gv-bar-label strong{font-family:var(--serif);font-weight:400;font-size:22px;color:var(--ink)}
+.gv-bar-track{height:10px;border-radius:99px;background:rgba(34,23,15,.08);margin-top:8px;overflow:hidden}
+.gv-bar-fill{height:100%;width:var(--amount);background:linear-gradient(90deg,var(--wall3),var(--wall));border-radius:99px}
+.gv-axis{display:flex;justify-content:space-between;font-size:13px;color:var(--ink2);margin-top:8px;padding:0 24px}
+.gv-map{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}
+.gv-map a{display:flex;gap:12px;align-items:baseline;padding:16px 16px;border-radius:14px;background:#f6efe6;font-weight:500;transition:background .3s}
+.gv-map a:hover{background:var(--sand)}
+.gv-map b{font-family:var(--serif);font-weight:400;color:var(--wall2)}
+.report-halves{grid-template-columns:1fr 1fr}
+.range-key{display:flex;gap:20px;font-size:14px;color:var(--ink2);margin-bottom:12px}
+.range-key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px;background:rgba(34,23,15,.14)}
+.range-key span+span::before{background:var(--wall)}
+.range-row{display:grid;grid-template-columns:150px 1fr;gap:8px 16px;align-items:center;padding:16px 0;border-bottom:1px solid rgba(34,23,15,.08)}
+.range-row b{font-weight:500}
+.range-track{position:relative;height:12px;border-radius:99px;background:rgba(34,23,15,.12)}
+.range-track span{position:absolute;top:0;bottom:0;border-radius:99px;background:var(--wall)}
+.range-values{grid-column:2;display:flex;justify-content:space-between;font-size:14px;color:var(--ink2)}
+.range-values strong{color:var(--wall2);font-weight:500}
+.reference-visual>p{font-size:15px;color:var(--ink2);margin-top:12px}
+.guide-flow,.estrogen-flow{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;padding:0}
+.guide-flow li,.estrogen-flow li{background:var(--sand);border-radius:16px;padding:16px}
+.guide-flow b,.estrogen-flow b{display:block;font-family:var(--serif);font-weight:400;font-size:30px;color:var(--wall2)}
+.guide-flow strong,.estrogen-flow strong{font-weight:500;font-size:16px}
+.reference-table{margin:16px 0 8px;overflow-x:auto;border-radius:18px;border:1px solid rgba(34,23,15,.1);background:#fbf7f1}
+.reference-table table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.45}
+.reference-table th,.reference-table td{text-align:left;padding:12px 16px;vertical-align:top;border-bottom:1px solid rgba(34,23,15,.08)}
+.reference-table thead th{background:var(--olive);color:var(--on);font-weight:500;font-size:14px}
+.reference-table tbody th{font-weight:500;color:var(--ink)}
+.reference-table tbody tr:last-child>*{border-bottom:0}
+.reference-table:focus-visible{outline:2px solid var(--wall);outline-offset:2px}
+.prep-check,.readiness-checks label{display:flex;gap:16px;align-items:flex-start;padding:16px 16px;margin-top:8px;border-radius:14px;background:#f6efe6;cursor:pointer;font-size:16.5px;line-height:1.5;transition:background .3s}
+.prep-check:hover,.readiness-checks label:hover{background:var(--sand)}
+.prep-check input,.readiness-checks input{appearance:none;flex:none;width:22px;height:22px;border-radius:7px;border:1.5px solid var(--ink2);margin-top:1px;display:grid;place-items:center;cursor:pointer;transition:background .2s,border-color .2s}
+.prep-check input:checked,.readiness-checks input:checked{background:var(--wall);border-color:var(--wall)}
+.prep-check input:checked::after,.readiness-checks input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.prep-check input:focus-visible,.readiness-checks input:focus-visible{outline:2px solid var(--wall);outline-offset:2px}
+.prep-check:has(input:checked) span,.readiness-checks label:has(input:checked) span{color:var(--ink2)}
+.readiness-checks{display:grid;gap:20px;margin-top:16px}
+.readiness-checks fieldset{border:0;padding:0}
+.readiness-checks legend{font-family:var(--serif);font-size:24px;margin-bottom:8px}
+.check-count{display:inline-block;margin-top:16px;padding:8px 16px;border-radius:99px;background:var(--ink);color:var(--bone);font-size:14.5px;font-weight:500}
+.dl{margin-top:clamp(40px,5vw,70px);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:var(--olive);color:var(--on);border-radius:24px;padding:clamp(26px,3vw,40px)}
+.dl h2{font-size:clamp(30px,3vw,44px);line-height:1}
+.dl p{color:var(--on2);margin-top:8px}
+.more{padding:0 0 clamp(90px,10vw,140px)}
+.more h2{font-size:clamp(34px,3.6vw,54px);line-height:1}
+.more .row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.more a{border-radius:20px;padding:24px;color:var(--on);min-height:220px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .5s var(--ease)}
+.more a:hover{transform:translateY(-4px)}
+.more a b{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.08}
+.more a span{font-size:15px;color:rgba(246,236,223,.85)}
+.more a.lp{color:var(--ink)}.more a.lp span{color:rgba(34,23,15,.7)}
+@media (max-width:960px){.body{grid-template-columns:1fr}.rail{display:none}.march-fig .gv-flow{grid-template-columns:1fr 1fr}.march-fig .gv-flow>div{min-height:150px}.more .row{grid-template-columns:1fr}}
+@media (max-width:640px){
+ .report-halves{grid-template-columns:1fr}
+ .march-fig .gv-flow{grid-template-columns:1fr}.march-fig .gv-flow>div{min-height:0;flex-direction:row;align-items:center;gap:16px}.march-fig .gv-flow h4{font-size:48px!important;flex:none}
+ .range-row{grid-template-columns:1fr}.range-values{grid-column:1}
+ .reference-table{overflow:visible;border:0;background:none}
+ .reference-table table,.reference-table tbody,.reference-table tr,.reference-table th,.reference-table td{display:block}
+ .reference-table thead{display:none}
+ .reference-table tr{background:#fbf7f1;border:1px solid rgba(34,23,15,.1);border-radius:16px;padding:8px 0;margin-bottom:8px}
+ .reference-table th,.reference-table td{border:0;padding:8px 16px}
+ .reference-table tbody th{font-family:var(--serif);font-weight:400;font-size:20px}
+ .reference-table td[data-label]::before{content:attr(data-label);display:block;font-size:12.5px;font-weight:500;color:var(--wall2)}
+}
+.lead:not(:has(>p)){padding-top:clamp(44px,5vw,70px)}
+/* Jimmy's framework guides */
+.chap .claim{margin:32px 0;padding:24px 32px;border-left:3px solid var(--wall);background:rgba(184,106,77,.07);border-radius:0 14px 14px 0}
+.chap .claim p{font-family:var(--serif);font-size:clamp(21px,1.9vw,25px);line-height:1.38;color:var(--ink);margin:0}
+.chap .note{margin:24px 0;padding:24px 24px;background:#f7f0e6;border:1px solid rgba(34,23,15,.08);border-radius:14px}
+.chap .note b{display:block;font-weight:500;font-size:15px;margin-bottom:8px;color:var(--wall2)}
+.chap .note p{margin:0;font-size:16px;color:var(--ink2)}
+.chap .note.warn{background:rgba(44,54,40,.06)}
+.chap .note.warn b{color:var(--olive)}
+.chap .sub{margin:32px 0 12px;font-family:var(--serif);font-size:22px;color:var(--ink)}
+.chap .mt{margin-top:24px}
+.chap .minicard{margin:16px 0;padding:20px 24px;background:#fbf6ef;border:1px solid rgba(34,23,15,.08);border-radius:14px}
+.chap .minicard h4,.chap .minicard b{font-weight:500;color:var(--ink)}
+.chap .minicard p{margin:8px 0 0;font-size:16px}
+.chap ol.steps{padding-left:0;counter-reset:st;list-style:none;margin:16px 0}
+.chap ol.steps li{counter-increment:st;position:relative;padding:16px 0 16px 52px;border-top:1px solid rgba(34,23,15,.08)}
+.chap ol.steps li::before{content:counter(st,decimal-leading-zero);position:absolute;left:0;top:13px;font-family:var(--serif);font-size:20px;color:var(--wall2)}
+.chap p.lead{font-family:var(--serif);font-size:clamp(21px,1.9vw,25px);line-height:1.38;color:var(--ink)}
+.chap .guide-table{margin:24px 0;overflow-x:auto;border:1px solid rgba(34,23,15,.1);border-radius:14px;background:#fbf6ef}
+.chap .guide-table table{width:100%;border-collapse:collapse;font-size:15px}
+.chap .guide-table th{text-align:left;font-weight:500;padding:16px 16px;background:rgba(34,23,15,.04);border-bottom:1px solid rgba(34,23,15,.1)}
+.chap .guide-table td{padding:12px 16px;vertical-align:top;border-top:1px solid rgba(34,23,15,.07)}
+.chap .guide-table tr:first-child td{border-top:0}
+@media (max-width:440px){.navin .brand{font-size:0;gap:0}.navin .brand img{width:32px;height:32px}}
+.close.plain{min-height:0;justify-content:center;text-align:center}.close.plain .in{display:flex;flex-direction:column;align-items:center;padding:clamp(96px,12vw,160px) 0}.close.plain h2{margin-left:auto;margin-right:auto}.close.plain p,.close.plain small{margin-left:auto;margin-right:auto}
+@media (max-width:860px){.close.plain .in{padding:96px 0}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;translate:0 0}}
+</style>
+<script id="polish-js">document.documentElement.classList.add("js")</script>
+<style id="polish">
+/* Polish layer, 2026-12-11. Impeccable audit + Taste checker + Emil Kowalski rules.
+   Added to every design C page by polish.py. Brand colours, fonts, copy and links are unchanged. */
+
+/* Typography: no lone words on the last line, comfortable line length */
+h1,h2,h3,h4{text-wrap:balance}
+p,li,blockquote,figcaption,dd{text-wrap:pretty}
+/* 60ch is about 75 characters of this typeface */
+.chap p,.chap li,main section>p,main .wrap>p,.note p,.claim p,.legal-page p,.legal-page li{max-width:60ch}
+
+/* Contrast: cream text on terracotta and olive at full strength (WCAG AA 4.5:1 or better) */
+:root{--on2:rgba(246,236,223,.9)}
+.close p,.bg-terra p,.bg-terra .lede,.bg-terra .eyebrow,.bg-dark .lede,#download .eyebrow,#download .lede,.badge-note{color:var(--on)!important}
+.more a span{color:var(--on)}
+.plate{color:var(--on)}
+.plate em{opacity:1!important;z-index:2;color:var(--on)}
+.more a.lp span{color:#2e1f15}
+.legal,.legal p{color:#a89d92;opacity:1!important}
+.bg-warm .c-role,.bg-warm .eyebrow,#apply .eyebrow{color:#86432d}
+/* text over photographs: a soft shadow so it stays readable on bright patches */
+.ph .kick,.ph .byline,.nav:not(.scrolled) #navlinks a,.cph .cap{text-shadow:0 1px 14px rgba(20,10,4,.45)}
+@media (max-width:760px){
+  .cph .cap{padding-top:64px}
+  .cph .cap::before{content:"";position:absolute;inset:-40px -60px -60px;z-index:-1;background:linear-gradient(180deg,transparent,rgba(20,10,4,.72) 55%)}
+}
+
+/* flow tiles: the step text takes the tile's own text colour at full strength */
+.gv-flow>div p{color:inherit!important}
+/* nav links over a hero photograph: a dark band at the top of the picture */
+.ph::before{content:"";position:absolute;inset:0 0 auto;height:180px;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(20,10,4,.55),transparent)}
+
+/* Heading sizes step down by level */
+.close h2{font-size:clamp(46px,6.6vw,96px)}
+.cph h3{font-size:clamp(32px,3.2vw,50px)}
+.ph h1[data-long],#h1[data-long]{font-size:clamp(42px,5.6vw,88px);max-width:18ch}
+
+/* Callouts: a soft panel instead of a coloured side stripe */
+.claim{border-left:0!important;border-radius:16px!important;background:rgba(184,106,77,.09)}
+.sequence-step{border-left:0!important}
+
+/* Headings retagged h4 to h3 in the guides keep their look */
+.cell h3{font-family:var(--sans);font-size:17px;font-weight:600;margin-top:14px;line-height:1.3}
+.gv-flow h3,.gv-tile h3,.gv-timeline h3,.report-halves h2{font-family:var(--sans)!important;font-size:17px!important;font-weight:500;margin-top:12px!important;line-height:1.3!important}
+.gv-timeline h3{margin-top:4px!important}
+.march-fig .gv-flow h3{font-family:var(--serif)!important;font-weight:300;font-size:48px!important;line-height:.9!important;margin:0!important;flex:none}
+.chap .minicard h3{font-weight:500;color:var(--ink)}
+
+/* Keyboard focus you can always see */
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.btn:focus-visible{outline-offset:4px}
+
+/* Phones: 44px tap targets, nothing past the screen edge */
+@media (max-width:760px){
+  .fgrid a{display:flex;align-items:center;min-height:44px;padding:0}
+  .fgrid{row-gap:12px}
+  a.ul{display:inline-flex;align-items:center;min-height:44px}
+}
+@media (max-width:420px){
+  .fgrid{grid-template-columns:1fr}
+  .fgrid a{overflow-wrap:anywhere}
+  .cqt-ctl{flex-wrap:wrap}
+}
+
+/* Press and hover (Emil): quick ease-out, a small press, hover only where there is a mouse */
+.btn{transition:gap .3s var(--ease),transform .16s var(--ease),background-color .2s var(--ease),box-shadow .2s var(--ease)}
+.btn:active{transform:scale(.97)}
+.more a:active,.chips button:active{transform:scale(.98);transition-duration:.12s}
+@media (hover:none){.btn:hover{gap:inherit}.more a:hover{transform:none}}
+.dot{animation-iteration-count:3!important}
+
+/* Without JavaScript, and with reduced motion, everything is already in place */
+html:not(.js) .rv{opacity:1;translate:none}
+html:not(.js) .sh-copy{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1!important;translate:none!important}.dot{animation:none}}
+</style>
+<style id="trail">
+/* Trail, chosen 2026-12-11. The site-wide part: night olive, deep clay and gold.
+   The home page also gets its own Trail block (drawings, MARCH trail) from editions.py. */
+:root{--ink2:#4e3c30;--wall:#7f3d27;--wall2:#7a3a25;--olive:#1f2a1c;--gold:#e8b04a}
+html{scroll-padding-top:100px}
+h2.serif{letter-spacing:-.03em}
+.bg-dark{background:#1f2a1c}
+.bg-dark .eyebrow,.bg-dark .c-role{color:var(--gold)}
+.close{background:#1f2a1c}
+.close::before{content:"";position:absolute;inset:auto 0 0;height:45%;background:radial-gradient(60% 100% at 80% 100%,rgba(232,176,74,.18),transparent 70%);pointer-events:none}
+.close .wrap{position:relative;z-index:1}
+/* keyboard focus: dark ring on light grounds, gold ring on dark ones */
+:focus-visible{outline-color:var(--focus,#22170f)!important}
+.ph,.close,.bg-dark,.bg-terra,.labs,.march,.otr,.coaches,footer,.sh-copy{--focus:var(--gold)}
+.nav.scrolled{--focus:#22170f}
+.dl,#download{--focus:#f6ecdf}
+.dl a.btn:focus-visible,#download a.btn:focus-visible{outline-width:3px!important;outline-offset:4px!important}
+.apx-panel{background:#1f2a1c}
+</style>
 </head>
-<body class="v2 page-metabolic-panel" data-guide="metabolic"><a class="skip-link" href="#main-content">Skip to content</a>
-<nav aria-label="Main navigation" class="nav"><div class="wrap">
-<a aria-label="Wesnoski Coaching" class="brand" href="index.html"><img alt="" height="180" src="assets/logo-180.png" width="180"/><span class="brand-logo" role="img" aria-label="Wesnoski Coaching"></span></a>
-<div class="nav-links"><a href="index.html#method">The Method</a><a href="coaches.html">The Team</a><a href="reviews.html">Stories</a><a href="resources.html">Free Guides</a><a href="app.html">The App</a><a class="btn nav-apply" href="apply.html">Apply for the Rebuild</a></div></div></nav>
-<main class="mag" id="main-content" tabindex="-1"><header class="mhero mwrap"><a class="back-link" href="resources.html">← All free guides</a>
-<div class="badge">A Wesnoski Coaching guide</div><h1>The Metabolic Panel Cheat Sheet</h1>
-<div class="deck">Insulin, glucose and lipids together, with the daily levers we use to improve the pattern.</div><p>One result is only part of the story. Our approach connects bloodwork with meals, muscle, sleep, stress and recovery so that the next step is more useful than another instruction to eat less.</p>
-<figure class="herofig"><svg viewbox="0 0 530 124" role="img" aria-label="Glucose, Context, Trend" xmlns="http://www.w3.org/2000/svg" style="font-family:Manrope,sans-serif"><rect x="10" y="16" width="150" height="92" rx="14" fill="#fffdf8" stroke="#aa6548"></rect><text x="28" y="45" fill="#995239" font-size="12">01</text><text x="85" y="77" text-anchor="middle" fill="#302721" font-size="17">Glucose</text><path d="M166 62 h18 m-6 -5 6 5 -6 5" fill="none" stroke="#aa6548" stroke-width="1.5"></path><rect x="190" y="16" width="150" height="92" rx="14" fill="#f0d5bf" stroke="#aa6548"></rect><text x="208" y="45" fill="#995239" font-size="12">02</text><text x="265" y="77" text-anchor="middle" fill="#302721" font-size="17">Context</text><path d="M346 62 h18 m-6 -5 6 5 -6 5" fill="none" stroke="#aa6548" stroke-width="1.5"></path><rect x="370" y="16" width="150" height="92" rx="14" fill="#fffdf8" stroke="#aa6548"></rect><text x="388" y="45" fill="#995239" font-size="12">03</text><text x="445" y="77" text-anchor="middle" fill="#302721" font-size="17">Trend</text></svg></figure></header><div class="mwrap"><article class="card big" id="three"><div class="tab">01 of 04</div><h3>The three numbers we read together</h3><p>Fasting insulin describes the insulin present after a fast. Fasting glucose describes the glucose in the blood at that point. Looking at both helps us ask how the body is maintaining glucose, rather than treating the glucose result as the entire metabolic picture.</p><figure class="gv-panel"><figcaption>Three perspectives on the same picture</figcaption><div class="gv-tiles"><div class="gv-tile"><span class="gv-number">01</span><h4>Insulin</h4><p>How much insulin is present after a fast.</p></div><div class="gv-tile"><span class="gv-number">02</span><h4>Glucose</h4><p>The glucose in the blood at that point.</p></div><div class="gv-tile"><span class="gv-number">03</span><h4>TG : HDL</h4><p>A metabolic clue from the lipid panel.</p></div></div></figure><p>Triglycerides and HDL add another perspective. The triglyceride-to-HDL ratio is a calculation from the lipid panel that our framework uses as a metabolic clue. It does not directly measure insulin sensitivity or replace the wider assessment.</p><p>We use narrower practice ranges than many laboratory intervals to guide our review. Those ranges help us decide what deserves attention; they do not establish a diagnosis.</p><p>When comparing tests, record whether the sample was fasting and follow the preparation instructions supplied for the test. Use the same units and include medications, illness and meaningful routine changes. A trend is easier to interpret when its conditions are clear.</p></article><article class="card big" id="meaning"><div class="tab">02 of 04</div><h3>What the numbers are telling us</h3><p>Insulin helps regulate the movement and storage of nutrients. In our coaching model, an elevated fasting-insulin pattern prompts a closer look at food intake, activity, body composition, sleep and recovery, even when glucose has not been flagged.</p><figure class="gv-panel"><figcaption>Use matching units before dividing</figcaption><div class="gv-flow"><div><span class="gv-number">01</span><h4>Triglycerides</h4><p>1.35 mmol/L × 88.57 ≈ 120 mg/dL</p></div><div><span class="gv-number">02</span><h4>HDL</h4><p>1.55 mmol/L × 38.67 ≈ 60 mg/dL</p></div><div><span class="gv-number">03</span><h4>Ratio</h4><p>120 ÷ 60 ≈ 2.0</p></div></div></figure><p>Glucose is influenced by food, liver glucose production, activity, stress, sleep and medication. A fasting result gives a specific snapshot. A1C adds a longer view but is also affected by the red blood cells on which it is measured.</p><p>Triglycerides carry energy through the circulation, while HDL participates in cholesterol transport. We use their relationship alongside the other findings. It should not be described as a direct particle-size test or a complete cardiovascular-risk assessment.</p><p>To calculate the conventional mg/dL ratio, divide triglycerides by HDL. If the report uses mmol/L, first multiply triglycerides by approximately 88.57 and HDL by 38.67. For example, triglycerides 1.35 mmol/L and HDL 1.55 mmol/L convert to approximately 120 and 60 mg/dL, giving a ratio of approximately 2.0. Dividing the unconverted values gives a different number.</p></article><article class="card big" id="a1c"><div class="tab">03 of 04</div><h3>Seven practical levers in the Wesnoski approach</h3><p>Walk after meals. A manageable ten-minute walk is a practical starting point. Make it fit the person’s ability and routine.</p><figure class="gv-panel"><figcaption>Seven practical levers</figcaption><div class="gv-tiles"><div class="gv-tile"><span class="gv-number">01</span><h4>Walk</h4><p>A manageable walk after meals.</p></div><div class="gv-tile"><span class="gv-number">02</span><h4>Build a complete plate</h4><p>Protein and tolerated plant foods.</p></div><div class="gv-tile"><span class="gv-number">03</span><h4>Train muscle</h4><p>Match resistance training to recovery.</p></div><div class="gv-tile"><span class="gv-number">04</span><h4>Review liquid sugar</h4><p>Start with one recurring drink.</p></div><div class="gv-tile"><span class="gv-number">05</span><h4>Review grazing</h4><p>Understand the reason for constant snacking.</p></div><div class="gv-tile"><span class="gv-number">06</span><h4>Protect sleep</h4><p>A sustainable, repeatable sleep routine.</p></div><div class="gv-tile"><span class="gv-number">07</span><h4>Body composition</h4><p>Preserve nourishment, muscle and recovery.</p></div></div></figure><p>Build a complete plate. Include a protein source and tolerated plant foods rather than relying on starch alone. Eating protein and vegetables first is one meal-structure option to try.</p><p>Train muscle consistently. Resistance training belongs in the plan because muscle uses glucose and supports physical capacity. The starting workload should match recovery, not overwhelm it.</p><p>Review liquid sugar. Look at sweet coffees, soft drinks and juice before making the rest of the diet unnecessarily restrictive. Choose one recurring drink to change first.</p><p>Review grazing. Understand whether constant snacking reflects habit, inadequate meals, training demands or medication needs. Build a meal rhythm that provides enough food rather than turning meal spacing into compulsory fasting.</p><p>Protect sleep. A sustainable sleep window and a repeatable evening routine are part of metabolic coaching, not extras added after the food plan.</p><p>Address body composition appropriately. Where fat loss is suitable, use a plan that preserves nourishment, muscle and recovery. Do not judge progress from scale weight alone.</p><p>These are tools to select and sequence. Starting all seven aggressively at once can make it difficult to identify what is helping or what is too much.</p></article><article class="card big" id="underneath"><div class="tab">04 of 04</div><h3>When the basics have not moved the pattern</h3><p>MARCH starts by checking whether the person has enough energy and recovery capacity for the plan. We review the thyroid picture, iron and other relevant nutrients, gut symptoms, sleep, stress and hormonal context when the history points there.</p><p>We also check the implementation. Were meals substantial enough? Was training recoverable? Did a work schedule repeatedly interrupt sleep? Did a new medicine or illness coincide with the change? An apparent failure of the plan may be a mismatch between its demands and the person’s life.</p><p>We commonly review progress over eight to twelve weeks. The actual timing depends on the marker, the change and any clinical monitoring already underway. Compare the new result with the previous result and the routine that produced it.</p></article></div><section class="mcta"><div class="mwrap"><p>Bring your bloodwork and the routine you are actually living. We can connect the findings and build the food, training and recovery plan around you.</p><a class="btn js-apply" data-guide="metabolic" href="apply.html">Apply for the Rebuild</a></div></section></main>
-<footer><div class="wrap"><div class="cols">
-<div><a aria-label="Wesnoski Coaching" class="brand" href="index.html"><img alt="" height="180" src="assets/logo-180.png" width="180"/><span class="brand-logo" role="img" aria-label="Wesnoski Coaching"></span></a>
-<p class="fp">1-on-1 functional health coaching for hormones, gut, energy, and the body that finally feels like yours. Built on the MARCH Method.</p></div>
-<div><h4>Practice</h4><a href="index.html#method">The Method</a><a href="coaches.html">The Team</a><a href="reviews.html">Stories</a><a href="index.html#faq">FAQ</a></div>
-<div><h4>Assess</h4><a href="resources.html">Free Guides</a><a href="app.html">The App</a><a href="assessment.html">MARCH Assessment</a><a href="calculator.html">TG:HDL Calculator</a><a href="apply.html">Apply</a></div>
-<div><h4>Contact</h4><a href="mailto:farren@wesnoskicoaching.com">farren@wesnoskicoaching.com</a><a href="https://wesnoskicoaching.github.io/links/">All our links</a><span class="location">Langley, BC</span></div>
+<body>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <div class="navin">
+    <a class="brand" href="index.html"><img src="assets/logo-180.png" alt="" width="26" height="26">Wesnoski Coaching</a>
+    <nav class="links" id="navlinks" aria-label="Main"><a href="index.html#method">The method</a><a href="coaches.html">Coaches</a><a href="reviews.html">Stories</a><a href="resources.html">Free guides</a><a href="app.html">The app</a></nav>
+    <a class="btn" href="apply.html">Tell us your story</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="navlinks" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+<main>
+<section class="ph" aria-labelledby="h1">
+  <img src="https://images.unsplash.com/photo-1795284280530-70c3f52fdb3e?w=2400&q=80&auto=format&fit=crop" alt="A mountain lit by evening light, reflected in an alpine lake" fetchpriority="high">
+  <div class="wrap in">
+    <div class="kick rise"><a class="ul" href="resources.html">&larr; All free guides</a><span>A Wesnoski Coaching guide &middot; 4 chapters</span></div>
+    <h1 id="h1" class="serif rise d1">The Metabolic Panel Cheat Sheet</h1>
+    <p class="sub rise d2">Insulin, glucose and lipids together, with the daily levers we use to improve the pattern.</p>
+    
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="lead"><p>One result is only part of the story. Our approach connects bloodwork with meals, muscle, sleep, stress and recovery so that the next step is more useful than another instruction to eat less.</p><figure class="route rv"><svg viewbox="0 0 530 124" role="img" aria-label="Glucose, Context, Trend" xmlns="http://www.w3.org/2000/svg" style="font-family:Hanken Grotesk,sans-serif"><rect x="10" y="16" width="150" height="92" rx="14" fill="#fbf6ef" stroke="#b86a4d"></rect><text x="28" y="45" fill="#9b4f35" font-size="12">01</text><text x="85" y="77" text-anchor="middle" fill="#22170f" font-size="17">Glucose</text><path d="M166 62 h18 m-6 -5 6 5 -6 5" fill="none" stroke="#b86a4d" stroke-width="1.5"></path><rect x="190" y="16" width="150" height="92" rx="14" fill="#e8cfb0" stroke="#b86a4d"></rect><text x="208" y="45" fill="#9b4f35" font-size="12">02</text><text x="265" y="77" text-anchor="middle" fill="#22170f" font-size="17">Context</text><path d="M346 62 h18 m-6 -5 6 5 -6 5" fill="none" stroke="#b86a4d" stroke-width="1.5"></path><rect x="370" y="16" width="150" height="92" rx="14" fill="#fbf6ef" stroke="#b86a4d"></rect><text x="388" y="45" fill="#9b4f35" font-size="12">03</text><text x="445" y="77" text-anchor="middle" fill="#22170f" font-size="17">Trend</text></svg></figure></section>
+  <div class="body">
+    <nav class="rail" aria-label="Chapters"><small>In this guide</small><a href="#three" data-id="three"><span>01</span>The three numbers we read together</a><a href="#meaning" data-id="meaning"><span>02</span>What the numbers are telling us</a><a href="#a1c" data-id="a1c"><span>03</span>Seven practical levers in the Wesnoski approach</a><a href="#underneath" data-id="underneath"><span>04</span>When the basics have not moved the pattern</a></nav>
+    <article><section class="chap" id="three" aria-labelledby="t-three"><div class="cn rv"><span class="serif">01</span> of 04</div><h2 id="t-three" class="rv">The three numbers we read together</h2><p class="first">Fasting insulin describes the insulin present after a fast. Fasting glucose describes the glucose in the blood at that point. Looking at both helps us ask how the body is maintaining glucose, rather than treating the glucose result as the entire metabolic picture.</p><figure class="gv-panel rv"><figcaption>Three perspectives on the same picture</figcaption><div class="gv-tiles"><div class="gv-tile"><span class="gv-number">01</span><h3>Insulin</h3><p>How much insulin is present after a fast.</p></div><div class="gv-tile"><span class="gv-number">02</span><h3>Glucose</h3><p>The glucose in the blood at that point.</p></div><div class="gv-tile"><span class="gv-number">03</span><h3>TG : HDL</h3><p>A metabolic clue from the lipid panel.</p></div></div></figure><p>Triglycerides and HDL add another perspective. The triglyceride-to-HDL ratio is a calculation from the lipid panel that our framework uses as a metabolic clue. It does not directly measure insulin sensitivity or replace the wider assessment.</p><p>We use narrower practice ranges than many laboratory intervals to guide our review. Those ranges help us decide what deserves attention; they do not establish a diagnosis.</p><p>When comparing tests, record whether the sample was fasting and follow the preparation instructions supplied for the test. Use the same units and include medications, illness and meaningful routine changes. A trend is easier to interpret when its conditions are clear.</p></section><section class="chap" id="meaning" aria-labelledby="t-meaning"><div class="cn rv"><span class="serif">02</span> of 04</div><h2 id="t-meaning" class="rv">What the numbers are telling us</h2><p class="first">Insulin helps regulate the movement and storage of nutrients. In our coaching model, an elevated fasting-insulin pattern prompts a closer look at food intake, activity, body composition, sleep and recovery, even when glucose has not been flagged.</p><figure class="gv-panel rv"><figcaption>Use matching units before dividing</figcaption><div class="gv-flow"><div><span class="gv-number">01</span><h3>Triglycerides</h3><p>1.35 mmol/L × 88.57 ≈ 120 mg/dL</p></div><div><span class="gv-number">02</span><h3>HDL</h3><p>1.55 mmol/L × 38.67 ≈ 60 mg/dL</p></div><div><span class="gv-number">03</span><h3>Ratio</h3><p>120 ÷ 60 ≈ 2.0</p></div></div></figure><p>Glucose is influenced by food, liver glucose production, activity, stress, sleep and medication. A fasting result gives a specific snapshot. A1C adds a longer view but is also affected by the red blood cells on which it is measured.</p><p>Triglycerides carry energy through the circulation, while HDL participates in cholesterol transport. We use their relationship alongside the other findings. It should not be described as a direct particle-size test or a complete cardiovascular-risk assessment.</p><p>To calculate the conventional mg/dL ratio, divide triglycerides by HDL. If the report uses mmol/L, first multiply triglycerides by approximately 88.57 and HDL by 38.67. For example, triglycerides 1.35 mmol/L and HDL 1.55 mmol/L convert to approximately 120 and 60 mg/dL, giving a ratio of approximately 2.0. Dividing the unconverted values gives a different number.</p></section><section class="chap" id="a1c" aria-labelledby="t-a1c"><div class="cn rv"><span class="serif">03</span> of 04</div><h2 id="t-a1c" class="rv">Seven practical levers in the Wesnoski approach</h2><p class="first">Walk after meals. A manageable ten-minute walk is a practical starting point. Make it fit the person’s ability and routine.</p><figure class="gv-panel rv"><figcaption>Seven practical levers</figcaption><div class="gv-tiles"><div class="gv-tile"><span class="gv-number">01</span><h3>Walk</h3><p>A manageable walk after meals.</p></div><div class="gv-tile"><span class="gv-number">02</span><h3>Build a complete plate</h3><p>Protein and tolerated plant foods.</p></div><div class="gv-tile"><span class="gv-number">03</span><h3>Train muscle</h3><p>Match resistance training to recovery.</p></div><div class="gv-tile"><span class="gv-number">04</span><h3>Review liquid sugar</h3><p>Start with one recurring drink.</p></div><div class="gv-tile"><span class="gv-number">05</span><h3>Review grazing</h3><p>Understand the reason for constant snacking.</p></div><div class="gv-tile"><span class="gv-number">06</span><h3>Protect sleep</h3><p>A sustainable, repeatable sleep routine.</p></div><div class="gv-tile"><span class="gv-number">07</span><h3>Body composition</h3><p>Preserve nourishment, muscle and recovery.</p></div></div></figure><p>Build a complete plate. Include a protein source and tolerated plant foods rather than relying on starch alone. Eating protein and vegetables first is one meal-structure option to try.</p><p>Train muscle consistently. Resistance training belongs in the plan because muscle uses glucose and supports physical capacity. The starting workload should match recovery, not overwhelm it.</p><p>Review liquid sugar. Look at sweet coffees, soft drinks and juice before making the rest of the diet unnecessarily restrictive. Choose one recurring drink to change first.</p><p>Review grazing. Understand whether constant snacking reflects habit, inadequate meals, training demands or medication needs. Build a meal rhythm that provides enough food rather than turning meal spacing into compulsory fasting.</p><p>Protect sleep. A sustainable sleep window and a repeatable evening routine are part of metabolic coaching, not extras added after the food plan.</p><p>Address body composition appropriately. Where fat loss is suitable, use a plan that preserves nourishment, muscle and recovery. Do not judge progress from scale weight alone.</p><p>These are tools to select and sequence. Starting all seven aggressively at once can make it difficult to identify what is helping or what is too much.</p></section><section class="chap" id="underneath" aria-labelledby="t-underneath"><div class="cn rv"><span class="serif">04</span> of 04</div><h2 id="t-underneath" class="rv">When the basics have not moved the pattern</h2><p class="first">MARCH starts by checking whether the person has enough energy and recovery capacity for the plan. We review the thyroid picture, iron and other relevant nutrients, gut symptoms, sleep, stress and hormonal context when the history points there.</p><p>We also check the implementation. Were meals substantial enough? Was training recoverable? Did a work schedule repeatedly interrupt sleep? Did a new medicine or illness coincide with the change? An apparent failure of the plan may be a mismatch between its demands and the person’s life.</p><p>We commonly review progress over eight to twelve weeks. The actual timing depends on the marker, the change and any clinical monitoring already underway. Compare the new result with the previous result and the routine that produced it.</p></section></article>
+  </div>
 </div>
-<p class="legal">Wesnoski Coaching provides health and performance coaching for educational purposes. Services are not medical advice, diagnosis, or treatment and are not a substitute for care from a licensed physician. Client results shared on this site are individual experiences and are not typical or guaranteed. Never start, stop, or change prescription medication without your physician. © 2026 Wesnoski Coaching Inc. All Rights Reserved.</p>
-<div class="foot-legal-links"><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="disclaimer.html">Medical Disclaimer</a></div>
-</div></footer>
-<script>
+
+<section class="more" aria-labelledby="h-more">
+  <div class="wrap">
+    <h2 id="h-more" class="serif rv">Keep reading</h2>
+    <div class="row"><a class="rv" href="iron-protocol.html" style="background:var(--olive)"><span>Bloodwork &middot; By Farren</span><b>The Complete Iron Protocol</b><span>Read the guide &rarr;</span></a><a class="rv" href="cholesterol-playbook.html" style="background:var(--olive2)"><span>Bloodwork &middot; By Farren</span><b>The Cholesterol Playbook</b><span>Read the guide &rarr;</span></a><a class="rv" href="jimmy-bloodwork.html" style="background:#3a4634"><span>Bloodwork &middot; By Jimmy</span><b>The Bloodwork Cheat Sheet</b><span>Read the guide &rarr;</span></a></div>
+  </div>
+</section>
+
+<section class="close plain" aria-labelledby="h-close">
+  
+  <div class="wrap in">
+    <h2 id="h-close" class="serif">Tell us your story</h2>
+    <p>Bring your bloodwork and the routine you are actually living. We can connect the findings and build the food, training and recovery plan around you.</p>
+    <a class="btn light" href="apply.html">Tell us your story <span>&rarr;</span></a>
+    <small><a class="ul" href="assessment.html">Or take the free assessment</a></small>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a class="brand" href="index.html" style="color:var(--on)"><img src="assets/logo-180.png" alt="" width="26" height="26">Wesnoski Coaching</a><p style="margin-top:10px;max-width:30ch">One-on-one health coaching for women and men. Langley, BC.</p></div>
+      <div><h3>Practice</h3><a href="index.html#method">The MARCH Method</a><a href="coaches.html">Coaches</a><a href="reviews.html">Stories</a><a href="app.html">The app</a></div>
+      <div><h3>Free tools</h3><a href="resources.html">Free guides</a><a href="assessment.html">MARCH Assessment</a><a href="calculator.html">TG:HDL Calculator</a><a href="apply.html">Apply</a></div>
+      <div><h3>Contact</h3><a href="mailto:farren@wesnoskicoaching.com">farren@wesnoskicoaching.com</a><a href="https://wesnoskicoaching.github.io/links/">All our links</a></div>
+    </div>
+    <div class="legal">
+      <p style="max-width:70ch">Wesnoski Coaching provides health and performance coaching for educational purposes. Services are not medical advice, diagnosis, or treatment. Client results are individual experiences and are not typical or guaranteed. &copy; 2026 Wesnoski Coaching Inc.</p>
+      <p style="opacity:.7">Photo by Greg Towns on Unsplash.</p>
+      <div class="foot-legal-links"><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="disclaimer.html">Medical disclaimer</a></div>
+    </div>
+  </div>
+</footer><script>
 (function(){
-  var guide = document.body.getAttribute("data-guide") || "unknown";
-  function send(name, extra){
-    if (!window.wcConsent || !window.wcConsent.allowsTracking()) return;
-    var p = Object.assign({guide: guide}, extra || {});
-    if (window.gtag) gtag("event", name, p);
-    /* GA4 keeps the guide label. Meta gets the event only, no topic. */
-    if (window.fbq)  fbq("trackCustom", name);
-  }
-  /* who clicks through to the application, and from which guide */
-  document.querySelectorAll("a.js-apply").forEach(function(a){
-    a.addEventListener("click", function(){ send("guide_apply_click"); });
-  });
-  /* who actually finishes the guide, fires once at 75 percent */
-  var fired = false;
-  window.addEventListener("scroll", function(){
-    if (fired) return;
-    var h = document.documentElement.scrollHeight - window.innerHeight;
-    if (h > 0 && (window.scrollY / h) >= 0.75){ fired = true; send("guide_read_75"); }
-  }, {passive:true});
+const nav=document.getElementById('nav'),ph=document.querySelector('.ph'),img=ph&&ph.querySelector(':scope>img');
+function f(){const y=scrollY;nav.classList.toggle('scrolled',y>(ph?ph.offsetHeight-80:10));}
+addEventListener('scroll',f,{passive:true});f();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+(function(){const n=document.getElementById('nav'),b=n&&n.querySelector('.menu');if(!b)return;function set(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',String(o));b.setAttribute('aria-label',o?'Close menu':'Menu')}b.addEventListener('click',()=>set(!n.classList.contains('open')));n.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>set(false)));addEventListener('keydown',ev=>{if(ev.code==='Escape'&&n.classList.contains('open')){set(false);b.focus()}})})();
+let pend=0;function sweep(){pend=0;document.querySelectorAll('.rv:not(.in)').forEach(el=>{if(el.getBoundingClientRect().top<innerHeight*1.05){el.classList.add('in');io.unobserve(el)}})}
+addEventListener('scroll',()=>{if(!pend)pend=requestAnimationFrame(sweep)},{passive:true});setTimeout(sweep,60);addEventListener('scrollend',sweep);let tm;addEventListener('scroll',()=>{clearTimeout(tm);tm=setTimeout(sweep,90)},{passive:true});
 })();
 </script>
-<script defer="" src="assets/nav.js"></script>
-<script defer src="assets/site.js?v=1795052430"></script>
-<script src="ui/pages.js?v=1795052430"></script>
-<script src="ui/guide.js?v=1795052430"></script>
-<script src="ui/fx.js?v=1795052430"></script>
+<script>
+(function(){
+const prog=document.getElementById('prog'),art=document.querySelector('article'),links=[...document.querySelectorAll('.rail a')],chs=[...document.querySelectorAll('.chap')];
+function f(){const r=art.getBoundingClientRect(),t=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));prog.style.setProperty('--pr',t);
+  let cur=chs[0].id;chs.forEach(c=>{if(c.getBoundingClientRect().top<innerHeight*.35)cur=c.id});links.forEach(a=>a.classList.toggle('on',a.dataset.id===cur));
+  const on=document.querySelector('.rail a.on');if(on){const rl=on.closest('.rail');if(rl&&rl.scrollHeight>rl.clientHeight+2){const d=on.offsetTop-rl.scrollTop;if(d<0||d>rl.clientHeight-on.offsetHeight)rl.scrollTop=on.offsetTop-rl.clientHeight/2;}}}
+addEventListener('scroll',f,{passive:true});f();
+const checks=[...document.querySelectorAll('.readiness-checks input')],count=document.querySelector('.check-count');
+checks.forEach(c=>c.addEventListener('change',()=>{if(count)count.textContent=checks.filter(x=>x.checked).length+' of '+checks.length+' items checked'}));
+})();
+</script>
+<script defer src="wc-gate.js"></script>
 </body>
 </html>

@@ -246,9 +246,20 @@
 
   /* --- mode: guide ------------------------------------------------ */
   function runGuide() {
-    var wrap = document.querySelector('div.mwrap');
-    if (!wrap) return;
-    var cards = [].slice.call(wrap.children);
+    var wrap = document.querySelector('div.mwrap'), cards;
+    if (wrap) {
+      cards = [].slice.call(wrap.children);
+    } else {
+      /* 2026 guide layout: chapters are section.chap inside .body > article,
+         with figures between them. Keep the first chapters (and what sits
+         between them) open, tease the next chapter, hide everything after. */
+      wrap = document.querySelector('.body > article');
+      if (!wrap) return;
+      var kids = [].slice.call(wrap.children);
+      var chaps = kids.filter(function (el) { return el.matches('section.chap'); });
+      if (chaps.length <= cfg.free) return;
+      cards = chaps.slice(0, cfg.free).concat(kids.slice(kids.indexOf(chaps[cfg.free])));
+    }
     if (cards.length <= cfg.free) return;
 
     injectStyles();
