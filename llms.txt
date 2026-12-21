@@ -1,0 +1,59 @@
+# Wesnoski Coaching
+
+> One-on-one functional health coaching for thyroid and Hashimoto's, hormones, perimenopause, gut health and functional bloodwork interpretation, for women and men in Canada, the US and the UK. Founded by Farren Brown, with coach Jimmy Baydoun.
+
+Every client works with a coach who reads their labs against functional ranges and builds one plan around their real life. Each week the client checks in on sleep, energy, digestion, training and weight, and a coach reviews it. They can message their coach in between. Calls run every 4 weeks or every 60 days, depending on the plan. Private lab testing is coordinated through Niahealth in Canada, Labcorp in the US and Youth Revisited in the UK.
+
+## Positioning
+
+We are certified functional health coaches who work alongside the physicians of the people we coach. We are not doctors. We never diagnose, prescribe or treat disease. Everything on this site is educational and is not medical advice.
+
+## The MARCH Method
+
+MARCH is the order we rebuild in, and every plan on the team follows it.
+
+1. Mitochondria: get your energy back first, so your body has something to heal with.
+2. Absorption and Detox: food actually breaks down, and waste actually leaves.
+3. Resilience: bring the stress load down. A body stuck in survival mode puts repair last.
+4. Cycle and Signal: hormones and thyroid come back once your body can respond.
+5. Healthspan and Strength: train and eat for a body that holds the result.
+
+## Core pages
+
+- [Home](https://www.wesnoskicoaching.com/): Functional health coaching for Hashimoto's, autoimmune concerns, hormones and gut, for women and men.
+- [Apply](https://www.wesnoskicoaching.com/apply.html): Apply for 1-on-1 coaching, then book a Discovery Call.
+- [Apply to work with Jimmy](https://www.wesnoskicoaching.com/jimmy-apply.html): Apply for 1-on-1 coaching with Coach Jimmy Baydoun.
+- [Stories](https://www.wesnoskicoaching.com/reviews.html): Videos and written stories from people we have coached.
+- [The coaches](https://www.wesnoskicoaching.com/coaches.html): Meet Farren Brown and Jimmy Baydoun, the coaches who build every plan on the MARCH Method.
+- [Farren Brown](https://www.wesnoskicoaching.com/farren.html): Head Coach and Founder. Built the MARCH Method. Bloodwork through a functional lens, hormones, gut and nervous system.
+- [Jimmy Baydoun](https://www.wesnoskicoaching.com/jimmy.html): Coach with an autoimmune focus. Gut and physique cases through the R3 System: Regulate, Repair, Rebuild.
+- [The MARCH Assessment](https://www.wesnoskicoaching.com/assessment.html): A two-minute assessment to see which step of MARCH your rebuild most likely starts on. Educational, not a diagnosis.
+- [TG:HDL Calculator](https://www.wesnoskicoaching.com/calculator.html): Calculate your triglyceride-to-HDL ratio, an early read on insulin resistance. Educational, not a diagnosis.
+- [The app](https://www.wesnoskicoaching.com/app.html): Plans, labs, check-ins and messages in one place, on the same file your coach works from.
+- [Free guides](https://www.wesnoskicoaching.com/resources.html): The library of free Wesnoski guides.
+
+## Guides by Farren Brown
+
+- [Why You're Still Bloated](https://www.wesnoskicoaching.com/gut-health.html): Recurring bloating, constipation or changing bowel habits: what happens, when it happens and what has already been tried.
+- [The Complete Iron Protocol](https://www.wesnoskicoaching.com/iron-protocol.html): How we read ferritin, look into a stalled response and plan iron around food, symptoms and medication.
+- [The Metabolic Panel Cheat Sheet](https://www.wesnoskicoaching.com/metabolic-panel.html): How glucose, A1C, insulin and lipids add to the picture, without turning a coaching target into a diagnosis.
+- [The Estrogen Clearance Guide](https://www.wesnoskicoaching.com/estrogen-clearance.html): How we connect cycle timing, digestion, recovery and hormone results.
+- [The Progesterone Playbook](https://www.wesnoskicoaching.com/progesterone-playbook.html): A physiology-first guide to female hormone stability: ovulation, progesterone, PMS, PMDD and PCOS.
+- [The Cholesterol Playbook](https://www.wesnoskicoaching.com/cholesterol-playbook.html): Standard lipids, ApoB, Lp(a), ratios and calcium scoring, with the limits of each made clear.
+- [Birth Control and Your Body](https://www.wesnoskicoaching.com/birth-control.html): Ovulation, bleeding, nutrient questions and planning a change, without assuming every contraceptive has the same effects.
+- [Depleted](https://www.wesnoskicoaching.com/depleted.html): Ten medication groups reviewed one by one: established effects, uncertain pairings and useful monitoring questions.
+
+## Guides by Jimmy Baydoun
+
+- [Bloodwork Cheat Sheet](https://www.wesnoskicoaching.com/jimmy-bloodwork.html): Conventional and functional ranges side by side for thyroid, blood sugar, iron, hormones and more.
+- [The GI-MAP Guide](https://www.wesnoskicoaching.com/jimmy-gi-map.html): What the at-home GI-MAP stool test looks at and how to prepare for it.
+- [The TRT Readiness Guide](https://www.wesnoskicoaching.com/jimmy-trt-readiness.html): For men considering TRT: the labs to run and what to address before or alongside any hormone therapy.
+- [The Healing Protocol](https://www.wesnoskicoaching.com/healing-protocol.html): The five-phase order Coach Jimmy Baydoun followed in his own gut-health case, and why the order matters.
+- [The R3 System](https://www.wesnoskicoaching.com/r3-system.html): Regulate, Repair, Rebuild: why the order you heal in matters, and how to find the phase you belong in.
+- [The Recomp Framework](https://www.wesnoskicoaching.com/recomp-framework.html): How gut health, inflammation, absorption, cortisol and the nervous system shape body recomposition.
+
+## Legal
+
+- [Disclaimer](https://www.wesnoskicoaching.com/disclaimer.html): Coaching is educational and is not medical advice, diagnosis or treatment.
+- [Privacy Policy](https://www.wesnoskicoaching.com/privacy.html): What we collect, how it is used and your choices.
+- [Terms](https://www.wesnoskicoaching.com/terms.html): Terms of use for this site and our services.
