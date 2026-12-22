@@ -126,6 +126,14 @@
 
   /* ---------- banner ---------- */
   function banner() {
+    if (!document.getElementById('cc-compact')) {
+      var st = document.createElement('style');
+      st.id = 'cc-compact';
+      st.textContent = '@media (max-width:620px){.cc.cc{left:10px;right:10px;bottom:10px}' +
+        '.cc .cc-in{padding:14px 16px;gap:10px;border-radius:16px}.cc .cc-t{flex:1 1 100%;font-size:13.5px;line-height:1.4}' +
+        '.cc .cc-b{width:100%}.cc .cc-b .btn{flex:1;min-height:44px;padding:8px 16px;display:flex;align-items:center;justify-content:center}}';
+      document.head.appendChild(st);
+    }
     var wrap = document.createElement('div');
     wrap.className = 'cc';
     wrap.setAttribute('role', 'dialog');
@@ -133,9 +141,8 @@
     wrap.setAttribute('aria-label', 'Cookie choices');
     wrap.innerHTML =
       '<div class="cc-in">' +
-        '<p class="cc-t">We use cookies to measure how this site is used and to show our content ' +
-        'on other platforms. Accept also enables live chat through GoHighLevel/LeadConnector. Optional analytics and chat stay off until you accept. Read our ' +
-        '<a href="privacy.html">Privacy Policy</a>.</p>' +
+        '<p class="cc-t">Optional cookies for analytics, ads and live chat stay off unless you accept. ' +
+        '<a href="privacy.html">Privacy Policy</a></p>' +
         '<div class="cc-b">' +
           '<button type="button" class="btn cc-yes">Accept</button>' +
           '<button type="button" class="btn ghost cc-no">Decline</button>' +

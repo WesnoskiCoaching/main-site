@@ -281,12 +281,47 @@
     calculator: { btn: '#calcBtn',    result: '#calcResult' }
   };
 
+  /* never ask for an email before there is something to show */
+  function missingInput(which) {
+    if (which === 'assessment') {
+      return document.querySelector('.q-item input:checked') ? '' : 'Tick at least one statement that sounds like you.';
+    }
+    var tg = document.getElementById('tg'), hdl = document.getElementById('hdl');
+    return tg && hdl && parseFloat(tg.value) > 0 && parseFloat(hdl.value) > 0 ? '' : 'Enter both numbers to see your ratio.';
+  }
+  function clearNeed() {
+    var n = document.querySelector('.wc-need');
+    if (n) n.parentNode.removeChild(n);
+  }
+  function showNeed(btn, text) {
+    clearNeed();
+    var n = document.createElement('p');
+    n.className = 'wc-need';
+    n.setAttribute('role', 'alert');
+    n.style.cssText = 'margin:14px 0 0;font-weight:500;color:#7f3d27';
+    n.textContent = text;
+    btn.parentNode.insertBefore(n, btn.nextSibling);
+  }
+  function hideGateNote() {
+    [].forEach.call(document.querySelectorAll('[data-gate-note]'), function (n) { n.style.display = 'none'; });
+  }
+
   function runTool(which) {
+    if (isUnlocked()) hideGateNote();
+    document.addEventListener('input', clearNeed);
     var t = TRIGGERS[which];
     if (!t) return;
     document.addEventListener('click', function (e) {
       var btn = e.target && e.target.closest && e.target.closest(t.btn);
       if (!btn) return;
+      var need = missingInput(which);
+      if (need) {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        showNeed(btn, need);
+        return;
+      }
+      clearNeed();
       if (isUnlocked()) return;
       e.preventDefault();
       e.stopImmediatePropagation();
@@ -363,6 +398,7 @@
   /* --- unlock in place, no navigation ----------------------------- */
   function revealAll() {
     setUnlocked();
+    hideGateNote();
     closeModal();
     var t = document.querySelector('.wc-teaser');
     if (t) t.classList.remove('wc-teaser');
